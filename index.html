@@ -1,1 +1,813 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Atit Bimali | Atit Bimali Portfolio</title><meta name="title" content="DeveloperFolio | Developer Portfolio Template"/><meta name="description" content="Software Developer Portfolio Template that helps you showcase your work and skills as a software developer"/><meta property="og:type" content="website"/><meta property="og:url" content="https://developerfolio.js.org/"/><meta property="og:title" content="DeveloperFolio | Developer Portfolio Template"/><meta property="og:description" content="Software Developer Portfolio Template that helps you showcase your work and skills as a software developer"/><meta property="twitter:card" content="summary_large_image"/><meta property="twitter:url" content="https://developerfolio.js.org/"/><meta property="twitter:title" content="DeveloperFolio | Developer Portfolio Template"/><meta property="twitter:description" content="Software Developer Portfolio Template that helps you showcase your work and skills as a software developer"/><meta name="msapplication-TileColor" content="#603cba"/><meta name="theme-color" content="#6c63ff"/><link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png?v8=qAJ44G5Bm7"/><link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png?v8=qAJ44G5Bm7"/><link rel="mask-icon" href="/safari-pinned-tab.svg?v8=qAJ44G5Bm7" color="#885bd5"/><link rel="shortcut icon" href="/favicon.ico?v8=qAJ44G5Bm7"/><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png?v8=qAJ44G5Bm7"/><link rel="manifest" href="/manifest.json"/><link rel="preload" href="/static/media/Montserrat-Regular.ee653992.ttf" as="font" type="font/woff" crossorigin/><link rel="preload" href="/static/media/Agustina.21f233e1.woff" as="font" type="font/woff" crossorigin/><script async src="https://www.googletagmanager.com/gtag/js?id=UA-135618960-2"></script><script>function gtag(){dataLayer.push(arguments)}window.dataLayer=window.dataLayer||[],gtag("js",new Date),gtag("config","UA-135618960-2")</script><link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/FortAwesome/Font-Awesome@5.15.4/css/all.min.css"/><script defer="defer" src="/static/js/main.15a952e5.js"></script><link href="/static/css/main.21b9c9ad.css" rel="stylesheet"></head><body><noscript>You need to enable JavaScript to run this app.</noscript><div id="root"></div></body></html>
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Atit Bimali — Software Engineer, Systems &amp; AI</title>
+  <meta name="description" content="Atit Bimali is a Software Engineer, DevSecOps specialist, and AI Engineering instructor based in Nepal. Exploring Linux kernel internals, custom ML inference engines, and consequence-aware AI." />
+  <link rel="canonical" href="https://atitbimali.com.np/" />
+  <meta name="theme-color" content="#21685A" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://atitbimali.com.np/" />
+  <meta property="og:title" content="Atit Bimali — Software Engineer, Systems &amp; AI" />
+  <meta property="og:description" content="Software Engineer building AI systems, secure backend infrastructure, and studying Linux kernel internals and custom ML inference engines." />
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/62683794?v=4" />
+
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Atit Bimali — Software Engineer, Systems &amp; AI" />
+  <meta name="twitter:description" content="Software Engineer, DevSecOps specialist, and AI instructor in Nepal. Live notes at notes.atitbimali.com.np." />
+  <meta name="twitter:image" content="https://avatars.githubusercontent.com/u/62683794?v=4" />
+
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="manifest" href="/manifest.json" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("atit-theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved === "dark" || saved === "light" ? saved : "light"
+        );
+      } catch (e) {
+        document.documentElement.setAttribute("data-theme", "light");
+      }
+    })();
+  </script>
+
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Atit Bimali",
+      "url": "https://atitbimali.com.np",
+      "jobTitle": "Software Engineer & DevSecOps Specialist",
+      "email": "mailto:atitbimali10@gmail.com",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Lalitpur",
+        "addressCountry": "NP"
+      },
+      "alumniOf": {
+        "@type": "CollegeOrUniversity",
+        "name": "Tribhuvan University (New Summit College)"
+      },
+      "sameAs": [
+        "https://github.com/AtitBimali",
+        "https://www.linkedin.com/in/atit-b-b237b4179/",
+        "https://medium.com/@atitbimali10",
+        "https://twitter.com/atit_tweets",
+        "https://notes.atitbimali.com.np"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="Atit Bimali home">
+        <span class="brand-mark" aria-hidden="true">AB</span>
+        <span>Atit Bimali</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary navigation">
+        <a href="#now">Now</a>
+        <a href="#experience">Experience</a>
+        <a href="#work">Work</a>
+        <a href="#notes">Notes</a>
+        <a href="#about">About</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="btn btn-ghost btn-sm" href="assets/Atit-Bimali-Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        <button class="btn btn-primary btn-sm header-subscribe" id="header-subscribe-btn" type="button" data-open-newsletter>Subscribe</button>
+        <button class="btn icon-btn" id="theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch to dark mode">
+          <span id="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button class="btn icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <nav class="mobile-nav" id="mobile-nav" aria-label="Mobile navigation">
+    <a href="#now">Now</a>
+    <a href="#experience">Experience</a>
+    <a href="#research">Research</a>
+    <a href="#work">Work</a>
+    <a href="#notes">Notes &amp; Updates</a>
+    <a href="#about">Stack &amp; Background</a>
+    <div class="mobile-nav-actions">
+      <a class="btn btn-sm" href="assets/Atit-Bimali-Resume.pdf" target="_blank" rel="noreferrer">Resume PDF</a>
+      <button class="btn btn-primary btn-sm" type="button" data-open-newsletter>Subscribe</button>
+    </div>
+  </nav>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-kicker">Gwarko, Lalitpur, Nepal &middot; Microsoft Learn Student Ambassador</p>
+          <h1 class="hero-title">Atit Bimali</h1>
+          <p class="hero-role">Software Engineer, DevSecOps Specialist &amp; AI Instructor.</p>
+          <p class="hero-bio">
+            I design secure backend systems, cloud infrastructure, and production AI workflows.
+            Right now, I'm going deeper down the stack — studying Linux kernel internals and building
+            my own hardware-aware ML inference engine — while teaching applied AI engineering and
+            researching consequence-aware LLM systems.
+          </p>
+
+          <div class="hero-ctas">
+            <a class="btn btn-primary" href="https://notes.atitbimali.com.np">Read Live Notes &rarr;</a>
+            <a class="btn" href="assets/Atit-Bimali-Resume.pdf" target="_blank" rel="noreferrer">Download Resume (PDF)</a>
+            <button class="btn btn-ghost" type="button" data-open-newsletter>Newsletter</button>
+          </div>
+
+          <div class="hero-links" aria-label="Social and contact links">
+            <a href="https://github.com/AtitBimali" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+            <a href="https://www.linkedin.com/in/atit-b-b237b4179/" target="_blank" rel="noreferrer">LinkedIn &#8599;</a>
+            <a href="https://medium.com/@atitbimali10" target="_blank" rel="noreferrer">Medium &#8599;</a>
+            <a href="https://twitter.com/atit_tweets" target="_blank" rel="noreferrer">X &#8599;</a>
+            <button type="button" data-copy-email id="copy-email-hero">atitbimali10@gmail.com</button>
+          </div>
+        </div>
+
+        <figure class="hero-portrait-wrap">
+          <img
+            class="hero-portrait"
+            src="https://avatars.githubusercontent.com/u/62683794?v=4"
+            alt="Portrait of Atit Bimali"
+            width="168"
+            height="168"
+            loading="eager"
+          />
+          <figcaption class="hero-portrait-cap">github.com/AtitBimali</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- 01 / Now -->
+    <section class="section" id="now">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-num">01</span>
+            <h2 class="section-title">What I'm Working On Now</h2>
+          </div>
+          <p class="section-sub">Deep systems learning &amp; active engineering tracks</p>
+        </div>
+
+        <div class="now-grid">
+          <article class="now-card reveal">
+            <span class="now-label">Active Deep-Dive</span>
+            <h3>Linux Kernel Internals</h3>
+            <p>
+              Learning in depth how the kernel works internally from power-on to userspace —
+              tracing the boot process, scheduling and process management, virtual filesystems,
+              device drivers, and the kernel networking stack. Documenting connected study notes
+              live from GitHub.
+            </p>
+            <div class="now-topics" aria-label="Kernel topics">
+              <span class="chip">Boot Process</span>
+              <span class="chip">Process Management</span>
+              <span class="chip">Filesystems</span>
+              <span class="chip">Device Drivers</span>
+              <span class="chip">Networking</span>
+            </div>
+            <div class="now-links">
+              <a href="https://notes.atitbimali.com.np/linux-kernel-internal">Open Live Notes &rarr;</a>
+              <a href="https://github.com/AtitBimali/linux-kernel-internal" target="_blank" rel="noreferrer">GitHub Repo &#8599;</a>
+            </div>
+          </article>
+
+          <article class="now-card reveal">
+            <span class="now-label">Active Build</span>
+            <h3>Custom ML Inference Engine</h3>
+            <p>
+              Building my own machine learning inference engine from first principles to run a
+              specific AI model on specific target hardware in a tightly optimized way — focusing
+              on memory layout, compute kernels, quantization trade-offs, and eliminating runtime
+              overhead.
+            </p>
+            <div class="now-topics" aria-label="Inference engine topics">
+              <span class="chip">Target-Specific Opt.</span>
+              <span class="chip">Memory Layout</span>
+              <span class="chip">Quantization</span>
+              <span class="chip">Low-Overhead Runtime</span>
+            </div>
+            <div class="now-links">
+              <a href="#newsletter">Follow Build Updates &rarr;</a>
+              <a href="https://github.com/AtitBimali" target="_blank" rel="noreferrer">Code on GitHub &#8599;</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="now-strip reveal">
+          <div class="now-strip-item">
+            <strong>Teaching &middot; Saarathi Academy (Dec 2026 – Present)</strong>
+            <span>AI Engineering &amp; ML Instructor leading a 12-week cohort across Python, ML, RAG, MCP agents, and MLOps.</span>
+          </div>
+          <div class="now-strip-item">
+            <strong>Research &middot; Independent (Oct 2026 – Present)</strong>
+            <span>Evaluating consequence-aware stages inside LLM workflows for enterprise decision quality.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-num">02</span>
+            <h2 class="section-title">Experience</h2>
+          </div>
+
+          <div class="filter-bar" role="group" aria-label="Filter experience by focus">
+            <button class="filter-btn active" type="button" data-role-filter="all" aria-pressed="true">All</button>
+            <button class="filter-btn" type="button" data-role-filter="ai" aria-pressed="false">AI &amp; ML</button>
+            <button class="filter-btn" type="button" data-role-filter="backend" aria-pressed="false">Backend &amp; Security</button>
+            <button class="filter-btn" type="button" data-role-filter="devops" aria-pressed="false">DevOps &amp; Cloud</button>
+          </div>
+        </div>
+
+        <div class="timeline" id="experience-timeline">
+          <article class="role-item" data-cats="ai devops">
+            <div class="role-meta">
+              <span class="role-date">Dec 2026 – Present</span>
+              Kathmandu, Nepal
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">AI Engineering &amp; ML Instructor</h3>
+                <a class="role-company" href="https://saarathiacademy.com.np/" target="_blank" rel="noreferrer">Saarathi Academy</a>
+                <span class="role-badge">Part-time</span>
+              </div>
+              <ul class="role-bullets">
+                <li>Delivering an intensive 12-week curriculum (TR-10) covering Python, classical ML, deep learning, NLP, and transformer architectures.</li>
+                <li>Teaching production RAG pipelines, vector stores, and evaluation with RAGAS alongside autonomous MCP tool servers, Mem0 memory, and LangGraph workflows.</li>
+                <li>Conducting line-by-line code reviews, OWASP prompt-injection defense training, and Dockerized FastAPI deployment with observability tracing.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item" data-cats="backend devops">
+            <div class="role-meta">
+              <span class="role-date">May 2026 – Oct 2026</span>
+              Tokyo, Japan (Remote)
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Software Engineer</h3>
+                <a class="role-company" href="https://www.nsp-inc.com/" target="_blank" rel="noreferrer">N&amp;S Partners</a>
+              </div>
+              <ul class="role-bullets">
+                <li>Architected and maintained backend services for <a href="https://www.v-sai.com/" target="_blank" rel="noreferrer">Vsai.com</a>, a high-traffic platform connecting fans with VTubers.</li>
+                <li>Engineered microservices using Go, PostgreSQL, <code>sqlc</code>, and Protocol Buffers (Protobuf) APIs.</li>
+                <li>Automated deployments on eApps and Cloudflare Workers, integrating Japanese payment gateways, centralized logging, and real-time dashboards.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item" data-cats="ai backend devops">
+            <div class="role-meta">
+              <span class="role-date">Jan 2025 – Apr 2026</span>
+              Boca Raton, FL (Remote)
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Founding Engineer</h3>
+                <a class="role-company" href="https://www.allysolutions.ai/" target="_blank" rel="noreferrer">Ally Solutions</a>
+              </div>
+              <ul class="role-bullets">
+                <li>Architected full-stack AI-driven applications using Python, Next.js, and modern reactive frameworks.</li>
+                <li>Integrated real-time voice and chat pipelines using Azure Communication Services and Amazon Connect, wired into enterprise CRM, booking, and ticketing systems.</li>
+                <li>Managed Microsoft Azure cloud infrastructure and partnered with AI research teams to ship autonomous workflows into production.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item" data-cats="ai backend">
+            <div class="role-meta">
+              <span class="role-date">Sep 2025 – Nov 2025</span>
+              Remote
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">LLM Trainer</h3>
+                <a class="role-company" href="https://www.turing.com/" target="_blank" rel="noreferrer">Turing</a>
+                <span class="role-badge">Contract</span>
+              </div>
+              <ul class="role-bullets">
+                <li>Designed NOI-level competitive programming benchmarks to evaluate LLM reasoning, brute-force validity, and optimal-strategy failure modes.</li>
+                <li>Labeled and assessed LLM-generated patches for open-source GitHub issues and PRs covering algorithm optimization, security vulnerabilities, and DevOps scenarios.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item" data-cats="backend devops">
+            <div class="role-meta">
+              <span class="role-date">Dec 2024 – Mar 2025</span>
+              Lalitpur, Nepal
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Software Engineer</h3>
+                <a class="role-company" href="https://codehimalaya.com/" target="_blank" rel="noreferrer">Code Himalaya</a>
+              </div>
+              <ul class="role-bullets">
+                <li>Designed enterprise APIs for <em>TrustAML</em>, an Anti-Money Laundering (AML) and Counter-Terrorist Financing (CFT) platform for financial institutions.</li>
+                <li>Managed secure on-premise banking deployments of Python and JavaScript services, remediated critical VAPT audit findings, and mentored junior engineers.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item" data-cats="backend devops">
+            <div class="role-meta">
+              <span class="role-date">Sep 2022 – Dec 2024</span>
+              Lalitpur, Nepal
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Python Developer &amp; DevOps Engineer</h3>
+                <a class="role-company" href="https://vidhypro.com/" target="_blank" rel="noreferrer">Vidhypro</a>
+              </div>
+              <ul class="role-bullets">
+                <li>Built multi-tenant JWT-based RBAC in Django REST Framework with IRD-compliant activity logging powered by Celery and Redis.</li>
+                <li>Led ERP microservices migration and automated CI/CD pipelines across Linux VPS hosts with Jenkins, Docker, Nginx, and Apache behind load balancers.</li>
+                <li>Enforced OWASP standards with Burp Suite and SonarQube (<strong>50% breach reduction</strong>) and deployed Prometheus, Grafana Cloud, and cAdvisor observability.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item is-hidden" data-cats="backend" data-earlier>
+            <div class="role-meta">
+              <span class="role-date">Jan 2023 – May 2023</span>
+              Thailand (Remote)
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Django &amp; Flask Developer</h3>
+                <span class="role-company">Supercomm IT</span>
+                <span class="role-badge">Contract</span>
+              </div>
+              <ul class="role-bullets">
+                <li>Migrated core backend services from Flask to Django to improve maintainability and scaling.</li>
+                <li>Resolved critical concurrency and race-condition bugs alongside security and database teams, and shipped third-party API integrations.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item is-hidden" data-cats="backend devops" data-earlier>
+            <div class="role-meta">
+              <span class="role-date">2022 – Jan 2023</span>
+              Chitwan, Nepal (Remote)
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Remote Backend Developer</h3>
+                <span class="role-company">Tech Himalayan</span>
+                <span class="role-badge">Contract</span>
+              </div>
+              <ul class="role-bullets">
+                <li>Built low-latency RESTful APIs and relational schemas for a multi-sport platform supporting React and Flutter clients.</li>
+                <li>Maintained staging/production CI/CD pipelines and automated API test suites.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="role-item is-hidden" data-cats="ai backend" data-earlier>
+            <div class="role-meta">
+              <span class="role-date">2021 – 2024</span>
+              Remote
+            </div>
+            <div>
+              <div class="role-header">
+                <h3 class="role-title">Freelance Web Developer</h3>
+                <span class="role-company">Fiverr &amp; Upwork</span>
+              </div>
+              <ul class="role-bullets">
+                <li>Built custom full-stack web applications, including AI-integrated HRMS and CRM tools, for international clients.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <div class="timeline-more">
+          <button class="btn btn-sm" id="toggle-earlier-roles" type="button" aria-expanded="false">Show 3 earlier roles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / Research -->
+    <section class="section" id="research">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-num">03</span>
+            <h2 class="section-title">Research</h2>
+          </div>
+          <p class="section-sub">Independent investigation</p>
+        </div>
+
+        <article class="research-card reveal">
+          <div class="research-meta">October 2026 – Present &middot; Independent Research</div>
+          <h3>Beyond Prompting: Evaluating Consequence-Aware AI in Enterprise Decision-Making</h3>
+          <p>
+            Investigating whether introducing an explicit consequence-evaluation stage inside LLM
+            workflows measurably improves decision reliability, factual grounding, and uncertainty
+            handling for enterprise use cases.
+          </p>
+          <ul class="research-points">
+            <li>Controlled experiments measuring downstream consequence identification and decision quality.</li>
+            <li>Structured scenario testing, experiment logging, and comparative evaluation metrics.</li>
+            <li>Prototype built with React, FastAPI, PostgreSQL, and Microsoft Azure AI Foundry.</li>
+            <li>Focused on practical reliability gaps beyond single-pass prompt engineering.</li>
+          </ul>
+          <div class="now-topics">
+            <span class="chip">React</span>
+            <span class="chip">FastAPI</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">Azure AI Foundry</span>
+            <span class="chip">LLM Evaluation</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 04 / Selected Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-num">04</span>
+            <h2 class="section-title">Selected Work</h2>
+          </div>
+          <p class="section-sub">Products, open-source packages &amp; infrastructure tools</p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 class="project-name"><a href="https://creatorcrush.digital/" target="_blank" rel="noreferrer">CreatorCrush</a></h3>
+              <span class="project-kind">Product &middot; Founder</span>
+            </div>
+            <p class="project-desc">
+              Influencer marketing platform connecting brands and creators through AI-powered matching,
+              verified engagement analytics, and a coin-based escrow payment ecosystem.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">AI Matching &middot; Escrow</span>
+              <a href="https://creatorcrush.digital/" target="_blank" rel="noreferrer">Visit &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 class="project-name"><a href="https://www.autoquote.digital/" target="_blank" rel="noreferrer">AutoQuote</a></h3>
+              <span class="project-kind">B2B SaaS</span>
+            </div>
+            <p class="project-desc">
+              AI-powered B2B sales proposal and quotation software supporting automated document
+              generation, Google Drive context ingestion, embeddable quote widgets, and WhatsApp bot quotes.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">LLMs &middot; Integrations</span>
+              <a href="https://www.autoquote.digital/" target="_blank" rel="noreferrer">Visit &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 class="project-name"><a href="https://notes.atitbimali.com.np/linux-kernel-internal">linux-kernel-internal</a></h3>
+              <span class="project-kind">Systems Notes</span>
+            </div>
+            <p class="project-desc">
+              Living repository documenting how the Linux kernel works under the hood — boot process,
+              scheduling, filesystems, device drivers, and networking — rendered live from GitHub.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">Markdown &middot; Cloudflare Worker</span>
+              <a href="https://notes.atitbimali.com.np/linux-kernel-internal">Read Live &rarr;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 class="project-name"><a href="https://pypi.org/project/djangonepal/" target="_blank" rel="noreferrer">django-nepal</a></h3>
+              <span class="project-kind">Open Source &middot; PyPI</span>
+            </div>
+            <p class="project-desc">
+              Installable Django package providing Nepal's provinces, districts, and local
+              administrative bodies as ready-to-use models and fixtures.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">Python &middot; Django</span>
+              <a href="https://github.com/AtitBimali/django-nepal" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 class="project-name"><a href="https://www.tastymonials.digital/" target="_blank" rel="noreferrer">TastyMonials</a></h3>
+              <span class="project-kind">Product &middot; Founder</span>
+            </div>
+            <p class="project-desc">
+              Lightweight testimonial collection, curation, and embed management platform designed for
+              fast-moving software products and independent founders.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">SaaS &middot; Web App</span>
+              <a href="https://www.tastymonials.digital/" target="_blank" rel="noreferrer">Visit &#8599;</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal">
+            <div class="project-top">
+              <h3 class="project-name"><a href="https://github.com/AtitBimali/Kubernetes-Setup" target="_blank" rel="noreferrer">Kubernetes-Setup</a></h3>
+              <span class="project-kind">DevOps &middot; Shell</span>
+            </div>
+            <p class="project-desc">
+              Automation scripts to bootstrap a clean Kubernetes cluster with <code>kubelet</code>,
+              <code>kubeadm</code>, and <code>kubectl</code> across control-plane and worker nodes.
+            </p>
+            <div class="project-foot">
+              <span class="project-stack">Bash &middot; Kubernetes</span>
+              <a href="https://github.com/AtitBimali/Kubernetes-Setup" target="_blank" rel="noreferrer">GitHub &#8599;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 / Notes & Updates -->
+    <section class="section" id="notes">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-num">05</span>
+            <h2 class="section-title">Notes &amp; Updates</h2>
+          </div>
+          <p class="section-sub">Live GitHub Markdown notes &amp; published essays</p>
+        </div>
+
+        <div class="notes-layout">
+          <div class="notes-hub-card reveal">
+            <div class="notes-card-head">
+              <h3 class="notes-repo-title">notes.atitbimali.com.np</h3>
+              <span class="live-pill" id="live-notes-status">Live from GitHub</span>
+            </div>
+            <p class="notes-desc">
+              I publish study notes straight to GitHub and read them here with connected relative
+              <code>.md</code> links, syntax highlighting, math, and tables of contents — synced
+              live directly from repo storage with zero manual rebuilds.
+            </p>
+
+            <div class="notes-repo-list" id="live-notes-list">
+              <div class="notes-repo-item">
+                <div class="notes-repo-item-top">
+                  <a href="https://notes.atitbimali.com.np/linux-kernel-internal">linux-kernel-internal</a>
+                  <span class="notes-repo-meta">main &middot; live</span>
+                </div>
+                <p>
+                  In-depth notes on how the Linux kernel works internally — boot process, process
+                  management, filesystems, device drivers, and networking.
+                </p>
+              </div>
+            </div>
+
+            <div class="notes-actions">
+              <a class="btn btn-primary btn-sm" href="https://notes.atitbimali.com.np">Browse All Notes &rarr;</a>
+              <button class="btn btn-sm" type="button" data-open-newsletter>Get Email Updates</button>
+            </div>
+          </div>
+
+          <div class="reveal">
+            <h3 class="articles-heading">Published Articles &amp; Essays</h3>
+            <ul class="article-list">
+              <li>
+                <a href="https://medium.com/@atitbimali10/the-rising-costs-of-apis-implications-for-developers-and-the-innovation-landscape-654cf00442de" target="_blank" rel="noreferrer">
+                  <span class="article-date">Jun 2023 &middot; Medium</span>
+                  <span class="article-title">The Rising Costs of APIs: Implications for Developers and the Innovation Landscape</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://medium.com/@atitbimali10/breaking-the-code-how-i-hacked-a-site-and-gained-control-over-any-blog-post-d1df4fc4fa03" target="_blank" rel="noreferrer">
+                  <span class="article-date">Apr 2023 &middot; Medium</span>
+                  <span class="article-title">Breaking the Code: How I Hacked a Site and Gained Control Over Any Blog Post</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://awstip.com/dockerizing-your-django-web-application-8ccaee0d52ea" target="_blank" rel="noreferrer">
+                  <span class="article-date">Dec 2022 &middot; AWS Tip</span>
+                  <span class="article-title">Dockerizing your Django Web Application</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://awstip.com/make-the-most-out-of-the-templates-with-django-custom-template-tags-9cae3fd0a792" target="_blank" rel="noreferrer">
+                  <span class="article-date">Dec 2022 &middot; AWS Tip</span>
+                  <span class="article-title">Make the most out of the templates with Django custom template tags</span>
+                </a>
+              </li>
+            </ul>
+            <div class="articles-more">
+              <a href="https://medium.com/@atitbimali10" target="_blank" rel="noreferrer">More on Medium &#8599;</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 / Technical Stack & Background -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <div class="section-title-group">
+            <span class="section-num">06</span>
+            <h2 class="section-title">Stack &amp; Background</h2>
+          </div>
+          <p class="section-sub">Tools, education &amp; certifications</p>
+        </div>
+
+        <div class="stack-grid reveal">
+          <div class="stack-col">
+            <h3>Systems &amp; Languages</h3>
+            <ul>
+              <li>Python 3</li>
+              <li>Go</li>
+              <li>JavaScript / TypeScript</li>
+              <li>C / C++ (Kernel &amp; Systems)</li>
+              <li>Linux / Bash</li>
+              <li>Protocol Buffers (Protobuf)</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>AI &amp; ML Engineering</h3>
+            <ul>
+              <li>RAG &amp; Vector Stores</li>
+              <li>LangGraph &amp; MCP Servers</li>
+              <li>RAGAS Evaluation</li>
+              <li>Azure AI Foundry</li>
+              <li>LLM Benchmarking</li>
+              <li>Inference Optimization</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>Backend &amp; Data</h3>
+            <ul>
+              <li>Django &amp; DRF</li>
+              <li>FastAPI &amp; Flask</li>
+              <li>Node.js &amp; Next.js</li>
+              <li>PostgreSQL &amp; sqlc</li>
+              <li>MySQL &amp; MongoDB</li>
+              <li>Redis &amp; Celery</li>
+            </ul>
+          </div>
+          <div class="stack-col">
+            <h3>Cloud, DevOps &amp; Security</h3>
+            <ul>
+              <li>Microsoft Azure &amp; AWS</li>
+              <li>Cloudflare Workers &amp; D1</li>
+              <li>Docker &amp; Kubernetes</li>
+              <li>Jenkins &amp; Argo CD</li>
+              <li>Prometheus &amp; Grafana</li>
+              <li>OWASP, Burp Suite, SonarQube</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="edu-cert-grid reveal">
+          <div>
+            <h3 class="sub-block-title">Education</h3>
+            <div class="edu-item">
+              <h4>BSc in Computer Science &amp; Information Technology</h4>
+              <p>Tribhuvan University (New Summit College)</p>
+              <p>Kathmandu, Nepal</p>
+              <span class="edu-date">2021 – 2025</span>
+            </div>
+          </div>
+
+          <div>
+            <h3 class="sub-block-title">Certifications</h3>
+            <ul class="cert-list">
+              <li>
+                <a href="https://drive.google.com/file/d/1_0SWgj9gN1Ad6fMl2fcLG2dJ3P1ph8bv/view?usp=sharing" target="_blank" rel="noreferrer">
+                  <span>Microsoft Learn Student Ambassador</span>
+                  <span class="cert-arrow">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://learn.microsoft.com/en-us/users/atitbimali-1360/achievements/ny9pt9hf" target="_blank" rel="noreferrer">
+                  <span>Azure Infrastructure as Code (IaC)</span>
+                  <span class="cert-arrow">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://www.credly.com/users/atit-bimali/badges" target="_blank" rel="noreferrer">
+                  <span>APISec Certified</span>
+                  <span class="cert-arrow">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://drive.google.com/file/d/1NEACqvAM6N1xJinbYLXi6rrBzAJ8uHIX/view" target="_blank" rel="noreferrer">
+                  <span>HackerRank Python Problem-Solving</span>
+                  <span class="cert-arrow">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://drive.google.com/file/d/1cVMYbcWuPF6ueIjxhc8c-WihDmS7j6SJ/view" target="_blank" rel="noreferrer">
+                  <span>Python Master Certification</span>
+                  <span class="cert-arrow">&#8599;</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://drive.google.com/file/d/19sBf8XZ2tWJKwIUWF5GtEw_sjchhoEPQ/view" target="_blank" rel="noreferrer">
+                  <span>AWS AWSome Day Certificate</span>
+                  <span class="cert-arrow">&#8599;</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 / Newsletter -->
+    <section class="section" id="newsletter">
+      <div class="container">
+        <div class="newsletter-band reveal">
+          <div>
+            <p class="modal-eyebrow">07 &middot; Newsletter</p>
+            <h2>Follow my notes &amp; updates</h2>
+            <p>
+              Get occasional emails when I publish new Linux kernel internals notes, progress on my
+              custom ML inference engine, or research takeaways. No spam, no fluff.
+            </p>
+          </div>
+
+          <form class="nl-form" data-subscribe-form data-source="section" novalidate>
+            <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <div class="nl-row">
+              <input class="nl-input" type="email" name="email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address" />
+              <button class="btn btn-primary" type="submit">Subscribe</button>
+            </div>
+            <span class="nl-fine">Stored securely in Cloudflare D1 &middot; Unsubscribe anytime by replying.</span>
+            <div class="nl-status" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <strong>Atit Bimali</strong> &middot; Lalitpur, Nepal &middot; &copy; <span id="footer-year">2027</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://notes.atitbimali.com.np">Notes</a>
+        <a href="https://github.com/AtitBimali" target="_blank" rel="noreferrer">GitHub</a>
+        <a href="https://www.linkedin.com/in/atit-b-b237b4179/" target="_blank" rel="noreferrer">LinkedIn</a>
+        <a href="https://medium.com/@atitbimali10" target="_blank" rel="noreferrer">Medium</a>
+        <a href="assets/Atit-Bimali-Resume.pdf" target="_blank" rel="noreferrer">Resume</a>
+        <a href="mailto:atitbimali10@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Newsletter Popup Modal -->
+  <div class="modal-backdrop" id="newsletter-modal" role="dialog" aria-modal="true" aria-labelledby="nl-modal-title" aria-hidden="true">
+    <div class="modal-card">
+      <button class="modal-close" type="button" data-close-newsletter aria-label="Close newsletter popup">&times;</button>
+      <p class="modal-eyebrow">Notes &amp; Updates</p>
+      <h2 class="modal-title" id="nl-modal-title">Get notified when new notes drop</h2>
+      <p class="modal-desc">
+        Short, practical dispatches on Linux kernel internals, building a custom ML inference
+        engine, and consequence-aware AI research.
+      </p>
+
+      <form class="nl-form" data-subscribe-form data-source="popup" novalidate>
+        <input class="hp-field" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" />
+        <input class="nl-input" type="text" name="name" placeholder="First name (optional)" autocomplete="given-name" aria-label="First name" />
+        <input class="nl-input" type="email" name="email" placeholder="you@example.com" required autocomplete="email" aria-label="Email address" />
+        <button class="btn btn-primary" type="submit">Subscribe to Notes</button>
+        <div class="nl-status" role="status" aria-live="polite"></div>
+        <button class="modal-dismiss" type="button" data-close-newsletter>Maybe later</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

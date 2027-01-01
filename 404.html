@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Page Not Found — Atit Bimali</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Newsreader:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/styles.css" />
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("atit-theme");
+        document.documentElement.setAttribute(
+          "data-theme",
+          saved === "dark" || saved === "light" ? saved : "light"
+        );
+      } catch (e) {}
+    })();
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="/">
+        <span class="brand-mark" aria-hidden="true">AB</span>
+        <span>Atit Bimali</span>
+      </a>
+      <div class="header-actions">
+        <a class="btn btn-sm" href="https://notes.atitbimali.com.np">Notes</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="error-page">
+    <div class="error-card">
+      <p class="modal-eyebrow">404</p>
+      <h1>Page not found</h1>
+      <p>The page you requested doesn't exist here. Head back to the portfolio or browse live engineering notes directly from GitHub.</p>
+      <div class="error-actions">
+        <a class="btn btn-primary" href="/">Back to Portfolio</a>
+        <a class="btn" href="https://notes.atitbimali.com.np">Open Live Notes &rarr;</a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
