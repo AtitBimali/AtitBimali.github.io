@@ -2,24 +2,40 @@
   margin-top: 20px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-left: 4px solid var(--accent-bright);
   border-radius: var(--radius);
   padding: 32px;
   box-shadow: var(--shadow-sm);
 }
 
-.research-period {
-  display: inline-block;
+.research-date {
+  display: inline-flex;
+  align-items: stretch;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  background: var(--bg-subtle);
   font-family: var(--font-mono);
-  font-size: 0.76rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--accent);
+  font-size: 0.78rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-muted);
+  margin-bottom: 14px;
+}
+
+.research-date-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px 9px;
   background: var(--accent-soft);
-  padding: 4px 10px;
-  border-radius: 999px;
-  margin-bottom: 12px;
+  color: var(--accent);
+  border-right: 1px solid var(--border);
+}
+
+.research-date-text {
+  padding: 5px 11px;
+  display: inline-flex;
+  align-items: center;
 }
 
 .research-title {

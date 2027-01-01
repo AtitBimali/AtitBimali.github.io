@@ -1,14 +1,13 @@
 import React from "react";
 import "./Footer.scss";
-import SocialMedia from "../socialMedia/SocialMedia.jsx";
-import {greeting, NOTES_URL, RESUME_URL} from "../../portfolio";
+import {contactInfo, greeting, NOTES_URL, RESUME_URL} from "../../portfolio";
 
 export default function Footer() {
   return (
     <footer className="site-footer">
       <div className="footer-inner">
         <div className="footer-meta">
-          <strong>{greeting.username}</strong> &middot; {greeting.location}{" "}
+          <strong>{greeting.username}</strong> &middot; {contactInfo.location}{" "}
           &middot; &copy; {new Date().getFullYear()}
         </div>
 
@@ -24,7 +23,6 @@ export default function Footer() {
           >
             Resume
           </a>
-          <SocialMedia compact />
         </div>
       </div>
     </footer>

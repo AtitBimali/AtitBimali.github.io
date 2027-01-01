@@ -8,14 +8,13 @@
 .notes-card {
   background: var(--bg-elevated);
   border: 1px solid var(--border);
-  border-top: 3px solid var(--accent-2);
   border-radius: var(--radius);
   padding: 26px;
   box-shadow: var(--shadow-sm);
   transition: border-color 0.16s ease;
 
   &:hover {
-    border-color: var(--accent-2);
+    border-color: var(--border-strong);
   }
 }
 

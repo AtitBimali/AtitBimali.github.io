@@ -112,11 +112,8 @@ export const skillsSection = {
   ],
   skillGroups: [
     {
-      step: "01",
       title: "Languages & Systems",
-      role: "Foundation & Runtime",
       icon: "cpu",
-      flowLabel: "Build",
       items: [
         "Python 3",
         "Go",
@@ -128,11 +125,8 @@ export const skillsSection = {
       ]
     },
     {
-      step: "02",
       title: "AI & ML",
-      role: "Models & Agents",
       icon: "brain",
-      flowLabel: "Intelligence",
       items: [
         "RAG",
         "LangGraph",
@@ -143,11 +137,8 @@ export const skillsSection = {
       ]
     },
     {
-      step: "03",
       title: "Backend & Data",
-      role: "APIs & Storage",
       icon: "database",
-      flowLabel: "Serve",
       items: [
         "Django / DRF",
         "FastAPI",
@@ -161,11 +152,8 @@ export const skillsSection = {
       ]
     },
     {
-      step: "04",
       title: "Cloud, DevOps & Security",
-      role: "Deploy & Harden",
       icon: "shield",
-      flowLabel: "Ship & Secure",
       items: [
         "Azure",
         "AWS",
@@ -347,7 +335,7 @@ export const researchSection = {
   title: "Research",
   projectTitle:
     "Beyond Prompting: Evaluating Consequence-Aware AI in Enterprise Decision-Making",
-  period: "October 2026 - Present",
+  period: "Oct 2026 - Present",
   summary:
     "Independent research investigating whether adding an explicit consequence-evaluation stage into LLM workflows improves the quality, factual grounding, and reliability of AI-assisted enterprise decisions.",
   bullets: [
@@ -405,22 +393,6 @@ export const bigProjects = {
       projectDesc: "Multi-sport web and mobile backend platform.",
       tags: ["REST API", "CI/CD"],
       footerLink: [{name: "Visit Website", url: "https://nepalsportz.com/"}]
-    },
-    {
-      projectName: "linux-kernel-internal",
-      projectDesc:
-        "Study notes on how the Linux kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
-      tags: ["Linux", "Kernel", "Markdown"],
-      footerLink: [
-        {
-          name: "Read Notes",
-          url: "https://notes.atitbimali.com.np/linux-kernel-internal"
-        },
-        {
-          name: "GitHub",
-          url: "https://github.com/AtitBimali/linux-kernel-internal"
-        }
-      ]
     }
   ],
   display: true

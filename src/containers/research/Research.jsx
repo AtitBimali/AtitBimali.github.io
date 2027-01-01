@@ -1,4 +1,5 @@
 import React from "react";
+import {Calendar} from "lucide-react";
 import "./Research.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
 import {researchSection} from "../../portfolio";
@@ -14,7 +15,12 @@ export default function Research() {
 
       <Reveal delay={0.08}>
         <article className="research-card">
-          <div className="research-period">{researchSection.period}</div>
+          <time className="research-date" dateTime="2026-10">
+            <span className="research-date-icon" aria-hidden="true">
+              <Calendar size={14} />
+            </span>
+            <span className="research-date-text">{researchSection.period}</span>
+          </time>
           <h3 className="research-title">{researchSection.projectTitle}</h3>
           <p className="research-summary">{researchSection.summary}</p>
           <ul className="research-bullets">
