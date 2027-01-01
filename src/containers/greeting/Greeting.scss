@@ -21,19 +21,6 @@
   align-items: center;
 }
 
-.greeting-location {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  font-family: var(--font-mono);
-  font-size: 0.78rem;
-  color: var(--accent);
-  background: var(--accent-soft);
-  padding: 5px 12px;
-  border-radius: 999px;
-  margin: 0 0 18px;
-}
-
 .greeting-title {
   font-family: var(--font-display);
   font-size: clamp(2.5rem, 5vw, 3.8rem);

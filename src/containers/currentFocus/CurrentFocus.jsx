@@ -11,14 +11,15 @@ export default function CurrentFocus() {
     <section className="section-container" id="focus">
       <Reveal>
         <h2 className="section-heading">{currentFocus.title}</h2>
-        <p className="section-subtitle">{currentFocus.subtitle}</p>
+        {currentFocus.subtitle && (
+          <p className="section-subtitle">{currentFocus.subtitle}</p>
+        )}
       </Reveal>
 
       <div className="focus-grid">
         {currentFocus.items.map((item, idx) => (
           <Reveal key={item.title} delay={idx * 0.08}>
             <article className="focus-card">
-              <span className="focus-label">{item.label}</span>
               <h3 className="focus-title">{item.title}</h3>
               <p className="focus-desc">{item.description}</p>
               <div className="focus-tags">

@@ -40,8 +40,7 @@ export const greeting = {
   username: "Atit Bimali",
   title: "Hi, I'm Atit",
   subtitle:
-    "Software Engineer, DevSecOps Specialist, and AI Engineering Instructor based in Lalitpur, Nepal. Building secure backend systems and production AI workflows while going deeper into Linux kernel internals and custom ML inference engines.",
-  location: "Lalitpur, Nepal",
+    "Software Engineer, DevSecOps Specialist, and AI Engineering Instructor. Building secure backend systems and production AI workflows while going deeper into Linux kernel internals and custom ML inference engines.",
   resumeLink: RESUME_URL,
   notesLink: NOTES_URL,
   animation: landingPerson,
@@ -61,11 +60,9 @@ export const socialMediaLinks = {
 };
 
 export const currentFocus = {
-  title: "Current Focus",
-  subtitle: "What I am learning and building right now.",
+  title: "What I'm Working On",
   items: [
     {
-      label: "Deep Dive",
       title: "Linux Kernel Internals",
       description:
         "Learning in depth how the kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
@@ -83,7 +80,6 @@ export const currentFocus = {
       repoUrl: "https://github.com/AtitBimali/linux-kernel-internal"
     },
     {
-      label: "Active Build",
       title: "Custom ML Inference Engine",
       description:
         "Building my own machine learning inference engine to run a specific AI model on specific target hardware in a highly optimized way.",
@@ -116,7 +112,11 @@ export const skillsSection = {
   ],
   skillGroups: [
     {
+      step: "01",
       title: "Languages & Systems",
+      role: "Foundation & Runtime",
+      icon: "cpu",
+      flowLabel: "Build",
       items: [
         "Python 3",
         "Go",
@@ -128,7 +128,11 @@ export const skillsSection = {
       ]
     },
     {
+      step: "02",
       title: "AI & ML",
+      role: "Models & Agents",
+      icon: "brain",
+      flowLabel: "Intelligence",
       items: [
         "RAG",
         "LangGraph",
@@ -139,7 +143,11 @@ export const skillsSection = {
       ]
     },
     {
+      step: "03",
       title: "Backend & Data",
+      role: "APIs & Storage",
+      icon: "database",
+      flowLabel: "Serve",
       items: [
         "Django / DRF",
         "FastAPI",
@@ -153,7 +161,11 @@ export const skillsSection = {
       ]
     },
     {
+      step: "04",
       title: "Cloud, DevOps & Security",
+      role: "Deploy & Harden",
+      icon: "shield",
+      flowLabel: "Ship & Secure",
       items: [
         "Azure",
         "AWS",

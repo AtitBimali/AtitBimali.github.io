@@ -1,5 +1,5 @@
 import React from "react";
-import {ArrowRight, FileText, MapPin} from "lucide-react";
+import {ArrowRight, FileText} from "lucide-react";
 import "./Greeting.scss";
 import SocialMedia from "../../components/socialMedia/SocialMedia.jsx";
 import DisplayLottie from "../../components/displayLottie/DisplayLottie.jsx";
@@ -13,10 +13,6 @@ export default function Greeting() {
     <section className="section-container greeting-section" id="top">
       <div className="greeting-grid">
         <Reveal>
-          <p className="greeting-location">
-            <MapPin size={14} aria-hidden="true" />
-            <span>{greeting.location}</span>
-          </p>
           <h1 className="greeting-title">{greeting.title}</h1>
           <p className="greeting-subtitle">{greeting.subtitle}</p>
           <SocialMedia />
