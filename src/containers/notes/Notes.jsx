@@ -1,18 +1,19 @@
-import React, { useEffect, useState } from "react";
-import { ArrowRight, ExternalLink } from "lucide-react";
+import React, {useEffect, useState} from "react";
+import {ArrowRight, ExternalLink} from "lucide-react";
 import "./Notes.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { NOTES_API_BASE, NOTES_URL, notesSection } from "../../portfolio";
+import {NOTES_API_BASE, NOTES_URL, notesSection} from "../../portfolio";
 
 export default function Notes() {
   const [repos, setRepos] = useState(notesSection.fallbackRepos);
 
   useEffect(() => {
     let active = true;
-    fetch(`${NOTES_API_BASE}/feed`, { headers: { Accept: "application/json" } })
+    fetch(`${NOTES_API_BASE}/feed`, {headers: {Accept: "application/json"}})
       .then(res => (res.ok ? res.json() : null))
       .then(data => {
-        if (!active || !Array.isArray(data?.repos) || data.repos.length === 0) return;
+        if (!active || !Array.isArray(data?.repos) || data.repos.length === 0)
+          return;
         setRepos(data.repos);
       })
       .catch(() => {
@@ -39,7 +40,10 @@ export default function Notes() {
               <article className="notes-card">
                 <div className="notes-card-top">
                   <a
-                    href={repo.notesUrl || `${NOTES_URL}/${encodeURIComponent(repo.name)}`}
+                    href={
+                      repo.notesUrl ||
+                      `${NOTES_URL}/${encodeURIComponent(repo.name)}`
+                    }
                     className="notes-card-title"
                   >
                     {repo.name}
@@ -48,22 +52,28 @@ export default function Notes() {
                     {count} {count === 1 ? "note" : "notes"}
                   </span>
                 </div>
-                {repo.description && <p className="notes-card-desc">{repo.description}</p>}
-                {Array.isArray(repo.recentFiles) && repo.recentFiles.length > 0 && (
-                  <ul className="notes-file-list">
-                    {repo.recentFiles.slice(0, 5).map(file => (
-                      <li key={file.path}>
-                        <a href={file.url}>
-                          <span>{file.title || file.path}</span>
-                          <span className="notes-file-path">{file.path}</span>
-                        </a>
-                      </li>
-                    ))}
-                  </ul>
+                {repo.description && (
+                  <p className="notes-card-desc">{repo.description}</p>
                 )}
+                {Array.isArray(repo.recentFiles) &&
+                  repo.recentFiles.length > 0 && (
+                    <ul className="notes-file-list">
+                      {repo.recentFiles.slice(0, 5).map(file => (
+                        <li key={file.path}>
+                          <a href={file.url}>
+                            <span>{file.title || file.path}</span>
+                            <span className="notes-file-path">{file.path}</span>
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  )}
                 <div className="notes-card-actions">
                   <a
-                    href={repo.notesUrl || `${NOTES_URL}/${encodeURIComponent(repo.name)}`}
+                    href={
+                      repo.notesUrl ||
+                      `${NOTES_URL}/${encodeURIComponent(repo.name)}`
+                    }
                     className="btn btn-primary btn-sm"
                   >
                     <span>Read Notes</span>

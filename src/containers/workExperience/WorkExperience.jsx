@@ -2,7 +2,7 @@ import React from "react";
 import "./WorkExperience.scss";
 import ExperienceCard from "../../components/experienceCard/ExperienceCard.jsx";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { workExperiences } from "../../portfolio";
+import {workExperiences} from "../../portfolio";
 
 export default function WorkExperience() {
   if (!workExperiences.display) return null;

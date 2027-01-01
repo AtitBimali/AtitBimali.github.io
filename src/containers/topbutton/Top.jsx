@@ -1,5 +1,5 @@
-import React, { useEffect, useState } from "react";
-import { ArrowUp } from "lucide-react";
+import React, {useEffect, useState} from "react";
+import {ArrowUp} from "lucide-react";
 import "./Top.scss";
 
 export default function Top() {
@@ -7,7 +7,7 @@ export default function Top() {
 
   useEffect(() => {
     const onScroll = () => setVisible(window.scrollY > 360);
-    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("scroll", onScroll, {passive: true});
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
@@ -17,7 +17,7 @@ export default function Top() {
     <button
       type="button"
       className="scroll-top-btn"
-      onClick={() => window.scrollTo({ top: 0, behavior: "smooth" })}
+      onClick={() => window.scrollTo({top: 0, behavior: "smooth"})}
       aria-label="Scroll to top"
       title="Back to top"
     >

@@ -1,8 +1,8 @@
 import React from "react";
-import { ArrowRight, ExternalLink } from "lucide-react";
+import {ArrowRight, ExternalLink} from "lucide-react";
 import "./CurrentFocus.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { currentFocus } from "../../portfolio";
+import {currentFocus} from "../../portfolio";
 
 export default function CurrentFocus() {
   if (!currentFocus.display) return null;
@@ -29,10 +29,7 @@ export default function CurrentFocus() {
                 ))}
               </div>
               <div className="focus-links">
-                <a
-                  href={item.primaryLink.url}
-                  className="focus-primary-link"
-                >
+                <a href={item.primaryLink.url} className="focus-primary-link">
                   <span>{item.primaryLink.label}</span>
                   <ArrowRight size={15} aria-hidden="true" />
                 </a>

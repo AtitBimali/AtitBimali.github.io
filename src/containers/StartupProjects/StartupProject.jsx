@@ -1,8 +1,8 @@
 import React from "react";
-import { ExternalLink } from "lucide-react";
+import {ExternalLink} from "lucide-react";
 import "./StartupProjects.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { bigProjects } from "../../portfolio";
+import {bigProjects} from "../../portfolio";
 
 export default function StartupProject() {
   if (!bigProjects.display) return null;
@@ -40,8 +40,16 @@ export default function StartupProject() {
                     <a
                       key={link.url}
                       href={link.url}
-                      target={link.url.startsWith("https://notes.") ? undefined : "_blank"}
-                      rel={link.url.startsWith("https://notes.") ? undefined : "noreferrer"}
+                      target={
+                        link.url.startsWith("https://notes.")
+                          ? undefined
+                          : "_blank"
+                      }
+                      rel={
+                        link.url.startsWith("https://notes.")
+                          ? undefined
+                          : "noreferrer"
+                      }
                       className="btn btn-sm"
                     >
                       <span>{link.name}</span>

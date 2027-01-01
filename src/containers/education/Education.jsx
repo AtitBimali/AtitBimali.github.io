@@ -1,7 +1,7 @@
 import React from "react";
 import "./Education.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { educationInfo } from "../../portfolio";
+import {educationInfo} from "../../portfolio";
 
 export default function Education() {
   if (!educationInfo.display) return null;
@@ -17,7 +17,11 @@ export default function Education() {
           <Reveal key={school.schoolName} delay={idx * 0.08}>
             <article className="education-card">
               <div className="education-logo-wrap">
-                <img src={school.logo} alt={school.schoolName} className="education-logo" />
+                <img
+                  src={school.logo}
+                  alt={school.schoolName}
+                  className="education-logo"
+                />
               </div>
               <div className="education-body">
                 <h3 className="education-school">{school.schoolName}</h3>

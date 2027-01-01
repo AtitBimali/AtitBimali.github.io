@@ -1,6 +1,6 @@
-import React, { useContext } from "react";
+import React, {useContext} from "react";
 import "./SocialMedia.scss";
-import { socialMediaLinks } from "../../portfolio";
+import {socialMediaLinks} from "../../portfolio";
 import StyleContext from "../../contexts/StyleContext.jsx";
 
 const ICONS = [
@@ -51,8 +51,8 @@ const ICONS = [
 const MAIL_PATH =
   "M3 5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h18a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2H3Zm0 2h18l-9 6.25L3 7Zm0 2.43 8.43 5.86a1 1 0 0 0 1.14 0L21 9.43V17H3V9.43Z";
 
-export default function SocialMedia({ compact = false }) {
-  const { notify } = useContext(StyleContext);
+export default function SocialMedia({compact = false}) {
+  const {notify} = useContext(StyleContext);
   if (!socialMediaLinks.display) return null;
 
   const copyEmail = async () => {

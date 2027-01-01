@@ -1,7 +1,7 @@
 import React from "react";
 import "./Podcast.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { podcastSection } from "../../portfolio";
+import {podcastSection} from "../../portfolio";
 
 export default function Podcast() {
   if (!podcastSection.display) return null;

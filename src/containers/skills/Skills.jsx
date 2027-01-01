@@ -1,9 +1,9 @@
 import React from "react";
-import { CheckCircle2 } from "lucide-react";
+import {CheckCircle2} from "lucide-react";
 import "./Skills.scss";
 import DisplayLottie from "../../components/displayLottie/DisplayLottie.jsx";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { skillsSection } from "../../portfolio";
+import {skillsSection} from "../../portfolio";
 
 export default function Skills() {
   if (!skillsSection.display) return null;
@@ -12,7 +12,10 @@ export default function Skills() {
     <section className="section-container" id="skills">
       <div className="skills-top-grid">
         <Reveal className="skills-visual">
-          <DisplayLottie animationData={skillsSection.animation} className="skills-lottie" />
+          <DisplayLottie
+            animationData={skillsSection.animation}
+            className="skills-lottie"
+          />
         </Reveal>
 
         <Reveal delay={0.1}>
@@ -21,7 +24,11 @@ export default function Skills() {
           <ul className="skills-bullet-list">
             {skillsSection.skills.map((line, i) => (
               <li key={i}>
-                <CheckCircle2 size={18} className="skill-check" aria-hidden="true" />
+                <CheckCircle2
+                  size={18}
+                  className="skill-check"
+                  aria-hidden="true"
+                />
                 <span>{line}</span>
               </li>
             ))}

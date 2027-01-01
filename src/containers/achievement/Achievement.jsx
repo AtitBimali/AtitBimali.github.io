@@ -1,8 +1,8 @@
 import React from "react";
-import { ExternalLink } from "lucide-react";
+import {ExternalLink} from "lucide-react";
 import "./Achievement.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { achievementSection } from "../../portfolio";
+import {achievementSection} from "../../portfolio";
 
 export default function Achievement() {
   if (!achievementSection.display) return null;

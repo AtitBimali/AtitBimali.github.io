@@ -1,20 +1,20 @@
-import React, { useContext, useEffect, useState } from "react";
-import { Menu, Moon, Sun, X } from "lucide-react";
+import React, {useContext, useEffect, useState} from "react";
+import {Menu, Moon, Sun, X} from "lucide-react";
 import "./Header.scss";
 import StyleContext from "../../contexts/StyleContext.jsx";
-import { greeting } from "../../portfolio";
+import {greeting} from "../../portfolio";
 
 const NAV_ITEMS = [
-  { label: "Skills", href: "#skills" },
-  { label: "Experience", href: "#experience" },
-  { label: "Research", href: "#research" },
-  { label: "Projects", href: "#projects" },
-  { label: "Notes", href: "#notes" },
-  { label: "Blogs", href: "#blogs" }
+  {label: "Skills", href: "#skills"},
+  {label: "Experience", href: "#experience"},
+  {label: "Research", href: "#research"},
+  {label: "Projects", href: "#projects"},
+  {label: "Notes", href: "#notes"},
+  {label: "Blogs", href: "#blogs"}
 ];
 
 export default function Header() {
-  const { isDark, changeTheme, openNewsletter } = useContext(StyleContext);
+  const {isDark, changeTheme, openNewsletter} = useContext(StyleContext);
   const [hidden, setHidden] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
 
@@ -31,14 +31,18 @@ export default function Header() {
       }
       lastY = y;
     };
-    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("scroll", onScroll, {passive: true});
     return () => window.removeEventListener("scroll", onScroll);
   }, [menuOpen]);
 
   return (
     <header className={`site-header ${hidden ? "is-hidden" : ""}`}>
       <div className="header-inner">
-        <a href="#top" className="brand-wordmark" aria-label={greeting.username}>
+        <a
+          href="#top"
+          className="brand-wordmark"
+          aria-label={greeting.username}
+        >
           <span className="brand-bracket">&lt;</span>
           <span className="brand-name">{greeting.username}</span>
           <span className="brand-bracket">/&gt;</span>

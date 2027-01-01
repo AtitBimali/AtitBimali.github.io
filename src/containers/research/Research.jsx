@@ -1,7 +1,7 @@
 import React from "react";
 import "./Research.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { researchSection } from "../../portfolio";
+import {researchSection} from "../../portfolio";
 
 export default function Research() {
   if (!researchSection.display) return null;

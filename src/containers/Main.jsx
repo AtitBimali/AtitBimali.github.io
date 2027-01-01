@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useRef, useState } from "react";
+import React, {useCallback, useEffect, useRef, useState} from "react";
 import Header from "../components/header/Header.jsx";
 import Greeting from "./greeting/Greeting.jsx";
 import CurrentFocus from "./currentFocus/CurrentFocus.jsx";
@@ -17,8 +17,8 @@ import NewsletterModal from "../components/newsletter/NewsletterModal.jsx";
 import Profile from "./profile/Profile.jsx";
 import Footer from "../components/footer/Footer.jsx";
 import Top from "./topbutton/Top.jsx";
-import { StyleProvider } from "../contexts/StyleContext.jsx";
-import { useLocalStorage } from "../hooks/useLocalStorage";
+import {StyleProvider} from "../contexts/StyleContext.jsx";
+import {useLocalStorage} from "../hooks/useLocalStorage";
 
 const NL_DISMISSED = "atit-nl-dismissed";
 const NL_SUBSCRIBED = "atit-nl-subscribed";
@@ -32,7 +32,10 @@ export default function Main() {
   const autoOpenedRef = useRef(false);
 
   useEffect(() => {
-    document.documentElement.setAttribute("data-theme", isDark ? "dark" : "light");
+    document.documentElement.setAttribute(
+      "data-theme",
+      isDark ? "dark" : "light"
+    );
   }, [isDark]);
 
   const changeTheme = useCallback(() => {
@@ -90,7 +93,7 @@ export default function Main() {
       }
     };
 
-    window.addEventListener("scroll", onScroll, { passive: true });
+    window.addEventListener("scroll", onScroll, {passive: true});
     return () => {
       window.clearTimeout(timer);
       window.removeEventListener("scroll", onScroll);
@@ -98,7 +101,7 @@ export default function Main() {
   }, []);
 
   return (
-    <StyleProvider value={{ isDark, changeTheme, openNewsletter, notify }}>
+    <StyleProvider value={{isDark, changeTheme, openNewsletter, notify}}>
       <div className={`app-shell ${isDark ? "dark-mode" : ""}`}>
         <Header />
         <main>

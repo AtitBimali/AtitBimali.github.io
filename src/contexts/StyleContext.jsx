@@ -1,4 +1,4 @@
-import { createContext } from "react";
+import {createContext} from "react";
 
 const StyleContext = createContext({
   isDark: false,

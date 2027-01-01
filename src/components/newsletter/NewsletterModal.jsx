@@ -1,17 +1,15 @@
-import React, { useEffect, useRef } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { X } from "lucide-react";
-import { useSubscribe } from "./NewsletterSection.jsx";
+import React, {useEffect, useRef} from "react";
+import {AnimatePresence, motion} from "framer-motion";
+import {X} from "lucide-react";
+import {useSubscribe} from "./NewsletterSection.jsx";
 import "./Newsletter.scss";
 
-export default function NewsletterModal({ isOpen, onClose }) {
+export default function NewsletterModal({isOpen, onClose}) {
   const inputRef = useRef(null);
-  const { email, setEmail, website, setWebsite, loading, status, handleSubmit } = useSubscribe(
-    "popup",
-    () => {
+  const {email, setEmail, website, setWebsite, loading, status, handleSubmit} =
+    useSubscribe("popup", () => {
       window.setTimeout(() => onClose(), 1400);
-    }
-  );
+    });
 
   useEffect(() => {
     if (!isOpen) return undefined;
@@ -34,10 +32,10 @@ export default function NewsletterModal({ isOpen, onClose }) {
       {isOpen && (
         <motion.div
           className="nl-modal-backdrop"
-          initial={{ opacity: 0 }}
-          animate={{ opacity: 1 }}
-          exit={{ opacity: 0 }}
-          transition={{ duration: 0.18 }}
+          initial={{opacity: 0}}
+          animate={{opacity: 1}}
+          exit={{opacity: 0}}
+          transition={{duration: 0.18}}
           onClick={e => {
             if (e.target === e.currentTarget) onClose();
           }}
@@ -48,10 +46,10 @@ export default function NewsletterModal({ isOpen, onClose }) {
         >
           <motion.div
             className="nl-modal-card"
-            initial={{ opacity: 0, y: 12, scale: 0.98 }}
-            animate={{ opacity: 1, y: 0, scale: 1 }}
-            exit={{ opacity: 0, y: 8, scale: 0.98 }}
-            transition={{ duration: 0.2 }}
+            initial={{opacity: 0, y: 12, scale: 0.98}}
+            animate={{opacity: 1, y: 0, scale: 1}}
+            exit={{opacity: 0, y: 8, scale: 0.98}}
+            transition={{duration: 0.2}}
           >
             <button
               type="button"
@@ -65,10 +63,14 @@ export default function NewsletterModal({ isOpen, onClose }) {
               Get notified when new notes drop
             </h2>
             <p className="nl-modal-desc">
-              Occasional emails on Linux kernel internals, building a custom ML inference engine,
-              and consequence-aware AI research.
+              Occasional emails on Linux kernel internals, building a custom ML
+              inference engine, and consequence-aware AI research.
             </p>
-            <form className="newsletter-form" onSubmit={handleSubmit} noValidate>
+            <form
+              className="newsletter-form"
+              onSubmit={handleSubmit}
+              noValidate
+            >
               <input
                 className="hp-field"
                 type="text"
@@ -91,7 +93,11 @@ export default function NewsletterModal({ isOpen, onClose }) {
                 autoComplete="email"
                 aria-label="Email address"
               />
-              <button className="btn btn-primary" type="submit" disabled={loading}>
+              <button
+                className="btn btn-primary"
+                type="submit"
+                disabled={loading}
+              >
                 {loading ? "Subscribing..." : "Subscribe"}
               </button>
               {status.text && (

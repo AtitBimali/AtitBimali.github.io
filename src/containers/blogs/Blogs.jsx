@@ -1,12 +1,15 @@
-import React, { useEffect, useState } from "react";
-import { ArrowUpRight } from "lucide-react";
+import React, {useEffect, useState} from "react";
+import {ArrowUpRight} from "lucide-react";
 import "./Blog.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { blogSection } from "../../portfolio";
+import {blogSection} from "../../portfolio";
 
 function extractSnippet(html) {
   if (typeof html !== "string") return "";
-  const text = html.replace(/<[^>]+>/g, " ").replace(/\s+/g, " ").trim();
+  const text = html
+    .replace(/<[^>]+>/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
   return text.length > 165 ? `${text.slice(0, 162).trim()}...` : text;
 }
 
@@ -14,7 +17,11 @@ function formatDate(raw) {
   if (!raw) return "";
   const d = new Date(raw.replace(" ", "T"));
   if (Number.isNaN(d.getTime())) return raw.slice(0, 10);
-  return d.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric" });
+  return d.toLocaleDateString("en-US", {
+    year: "numeric",
+    month: "short",
+    day: "numeric"
+  });
 }
 
 export default function Blogs() {
@@ -49,10 +56,16 @@ export default function Blogs() {
             >
               <div className="blog-card-top">
                 <span className="blog-date">{formatDate(blog.pubDate)}</span>
-                <ArrowUpRight size={16} className="blog-arrow" aria-hidden="true" />
+                <ArrowUpRight
+                  size={16}
+                  className="blog-arrow"
+                  aria-hidden="true"
+                />
               </div>
               <h3 className="blog-title">{blog.title}</h3>
-              <p className="blog-excerpt">{extractSnippet(blog.content || blog.description)}</p>
+              <p className="blog-excerpt">
+                {extractSnippet(blog.content || blog.description)}
+              </p>
             </a>
           </Reveal>
         ))}

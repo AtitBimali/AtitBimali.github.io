@@ -1,8 +1,8 @@
-import React, { useEffect, useState } from "react";
-import { BookMarked, GitFork, Star } from "lucide-react";
+import React, {useEffect, useState} from "react";
+import {BookMarked, GitFork, Star} from "lucide-react";
 import "./Project.scss";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { openSource, socialMediaLinks } from "../../portfolio";
+import {openSource, socialMediaLinks} from "../../portfolio";
 
 export default function Projects() {
   const [repos, setRepos] = useState([]);
@@ -38,13 +38,17 @@ export default function Projects() {
                 <BookMarked size={16} aria-hidden="true" />
                 <span className="oss-name">{repo.name}</span>
               </div>
-              <p className="oss-desc">{repo.description || "GitHub repository."}</p>
+              <p className="oss-desc">
+                {repo.description || "GitHub repository."}
+              </p>
               <div className="oss-meta">
                 {repo.primaryLanguage && (
                   <span className="oss-lang">
                     <span
                       className="oss-lang-dot"
-                      style={{ backgroundColor: repo.primaryLanguage.color || "#0F766E" }}
+                      style={{
+                        backgroundColor: repo.primaryLanguage.color || "#0F766E"
+                      }}
                     />
                     {repo.primaryLanguage.name}
                   </span>

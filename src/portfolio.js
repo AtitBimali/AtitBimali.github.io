@@ -65,7 +65,13 @@ export const currentFocus = {
       title: "Linux Kernel Internals",
       description:
         "Learning in depth how the kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
-      tags: ["Boot Process", "Process Management", "Filesystems", "Device Drivers", "Networking"],
+      tags: [
+        "Boot Process",
+        "Process Management",
+        "Filesystems",
+        "Device Drivers",
+        "Networking"
+      ],
       primaryLink: {
         label: "Read Notes",
         url: "https://notes.atitbimali.com.np/linux-kernel-internal"
@@ -77,7 +83,12 @@ export const currentFocus = {
       title: "Custom ML Inference Engine",
       description:
         "Building my own machine learning inference engine to run a specific AI model on specific target hardware in a highly optimized way.",
-      tags: ["Hardware Optimization", "Memory Layout", "Quantization", "Low-Overhead Runtime"],
+      tags: [
+        "Hardware Optimization",
+        "Memory Layout",
+        "Quantization",
+        "Low-Overhead Runtime"
+      ],
       primaryLink: {
         label: "Follow Updates",
         url: "#newsletter"
@@ -102,19 +113,55 @@ export const skillsSection = {
   skillGroups: [
     {
       title: "Languages & Systems",
-      items: ["Python 3", "Go", "JavaScript", "TypeScript", "C / C++", "Linux / Bash", "Protobuf"]
+      items: [
+        "Python 3",
+        "Go",
+        "JavaScript",
+        "TypeScript",
+        "C / C++",
+        "Linux / Bash",
+        "Protobuf"
+      ]
     },
     {
       title: "AI & ML",
-      items: ["RAG", "LangGraph", "MCP Servers", "RAGAS", "Azure AI Foundry", "Inference Optimization"]
+      items: [
+        "RAG",
+        "LangGraph",
+        "MCP Servers",
+        "RAGAS",
+        "Azure AI Foundry",
+        "Inference Optimization"
+      ]
     },
     {
       title: "Backend & Data",
-      items: ["Django / DRF", "FastAPI", "Flask", "Next.js", "PostgreSQL", "sqlc", "Redis", "Celery", "MongoDB"]
+      items: [
+        "Django / DRF",
+        "FastAPI",
+        "Flask",
+        "Next.js",
+        "PostgreSQL",
+        "sqlc",
+        "Redis",
+        "Celery",
+        "MongoDB"
+      ]
     },
     {
       title: "Cloud, DevOps & Security",
-      items: ["Azure", "AWS", "Cloudflare Workers", "Docker", "Kubernetes", "Jenkins", "Argo CD", "Prometheus", "Grafana", "OWASP"]
+      items: [
+        "Azure",
+        "AWS",
+        "Cloudflare Workers",
+        "Docker",
+        "Kubernetes",
+        "Jenkins",
+        "Argo CD",
+        "Prometheus",
+        "Grafana",
+        "OWASP"
+      ]
     }
   ],
   display: true
@@ -279,7 +326,8 @@ export const workExperiences = {
 export const researchSection = {
   display: true,
   title: "Research",
-  projectTitle: "Beyond Prompting: Evaluating Consequence-Aware AI in Enterprise Decision-Making",
+  projectTitle:
+    "Beyond Prompting: Evaluating Consequence-Aware AI in Enterprise Decision-Making",
   period: "October 2026 - Present",
   summary:
     "Independent research investigating whether adding an explicit consequence-evaluation stage into LLM workflows improves the quality, factual grounding, and reliability of AI-assisted enterprise decisions.",
@@ -298,37 +346,43 @@ export const bigProjects = {
     {
       image: allyDashboard,
       projectName: "Ally Solutions Dashboard",
-      projectDesc: "Voice and chat analytics dashboard for AI-powered customer interactions.",
+      projectDesc:
+        "Voice and chat analytics dashboard for AI-powered customer interactions.",
       tags: ["Python", "Next.js", "Azure"],
-      footerLink: [{ name: "Visit Website", url: "https://allysolutions.ai/" }]
+      footerLink: [{name: "Visit Website", url: "https://allysolutions.ai/"}]
     },
     {
       projectName: "AutoQuote",
       projectDesc:
         "AI-powered B2B sales proposal and quotation software with automated document creation, Google Drive context ingestion, embeddable quote widgets, and WhatsApp bot quotes.",
       tags: ["AI", "B2B SaaS", "Integrations"],
-      footerLink: [{ name: "Visit Website", url: "https://www.autoquote.digital/" }]
+      footerLink: [
+        {name: "Visit Website", url: "https://www.autoquote.digital/"}
+      ]
     },
     {
       image: providhyImg,
       projectName: "Providhy ERP",
-      projectDesc: "Multi-tenant business management ERP platform built on microservices.",
+      projectDesc:
+        "Multi-tenant business management ERP platform built on microservices.",
       tags: ["Django", "Docker", "PostgreSQL"],
-      footerLink: [{ name: "Visit Website", url: "https://providhy.com/" }]
+      footerLink: [{name: "Visit Website", url: "https://providhy.com/"}]
     },
     {
       image: dblegalImg,
       projectName: "DBLegal CRM",
       projectDesc: "Customer relationship management system deployed on Azure.",
       tags: ["CRM", "Azure", "Web App"],
-      footerLink: [{ name: "Visit Website", url: "https://dblegalcrm.azurewebsites.net/" }]
+      footerLink: [
+        {name: "Visit Website", url: "https://dblegalcrm.azurewebsites.net/"}
+      ]
     },
     {
       image: nepalSportsImg,
       projectName: "Nepal Sports",
       projectDesc: "Multi-sport web and mobile backend platform.",
       tags: ["REST API", "CI/CD"],
-      footerLink: [{ name: "Visit Website", url: "https://nepalsportz.com/" }]
+      footerLink: [{name: "Visit Website", url: "https://nepalsportz.com/"}]
     },
     {
       projectName: "linux-kernel-internal",
@@ -336,8 +390,14 @@ export const bigProjects = {
         "Study notes on how the Linux kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
       tags: ["Linux", "Kernel", "Markdown"],
       footerLink: [
-        { name: "Read Notes", url: "https://notes.atitbimali.com.np/linux-kernel-internal" },
-        { name: "GitHub", url: "https://github.com/AtitBimali/linux-kernel-internal" }
+        {
+          name: "Read Notes",
+          url: "https://notes.atitbimali.com.np/linux-kernel-internal"
+        },
+        {
+          name: "GitHub",
+          url: "https://github.com/AtitBimali/linux-kernel-internal"
+        }
       ]
     }
   ],
@@ -371,7 +431,8 @@ export const achievementSection = {
   achievementsCards: [
     {
       title: "Microsoft Student Ambassador",
-      subtitle: "Microsoft Learn AI Skills Challenge & Student Ambassador credential.",
+      subtitle:
+        "Microsoft Learn AI Skills Challenge & Student Ambassador credential.",
       image: mlsaCert,
       imageAlt: "Microsoft Learn Student Ambassador certificate",
       footerLink: [
@@ -395,7 +456,8 @@ export const achievementSection = {
     },
     {
       title: "API Security Fundamentals",
-      subtitle: "APISec University certification in API security and risk mitigation.",
+      subtitle:
+        "APISec University certification in API security and risk mitigation.",
       image: apisecCert,
       imageAlt: "APISec Fundamentals badge",
       footerLink: [
@@ -419,7 +481,8 @@ export const achievementSection = {
     },
     {
       title: "AWS AWSome Day",
-      subtitle: "Certificate for completing the AWS AWSome Day online conference.",
+      subtitle:
+        "Certificate for completing the AWS AWSome Day online conference.",
       image: awsCert,
       imageAlt: "AWS AWSome Day certificate",
       footerLink: [
@@ -443,7 +506,8 @@ export const achievementSection = {
     },
     {
       title: "Python Beyond Basics",
-      subtitle: "Advanced Python concepts including object-oriented programming.",
+      subtitle:
+        "Advanced Python concepts including object-oriented programming.",
       image: pythonBeyondCert,
       imageAlt: "Python Beyond Basics certificate",
       footerLink: [
@@ -471,7 +535,8 @@ export const achievementSection = {
 
 export const blogSection = {
   title: "Blogs",
-  subtitle: "Writing about backend engineering, security, and developer tooling.",
+  subtitle:
+    "Writing about backend engineering, security, and developer tooling.",
   display: true
 };
 

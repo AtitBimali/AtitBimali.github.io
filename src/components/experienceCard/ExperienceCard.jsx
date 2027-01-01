@@ -1,11 +1,14 @@
 import React from "react";
-import { ExternalLink, MapPin } from "lucide-react";
+import {ExternalLink, MapPin} from "lucide-react";
 import "./ExperienceCard.scss";
 
-export default function ExperienceCard({ cardInfo }) {
+export default function ExperienceCard({cardInfo}) {
   return (
     <article className="exp-card">
-      <div className="exp-card-banner" style={{ background: cardInfo.accent || "#0F766E" }}>
+      <div
+        className="exp-card-banner"
+        style={{background: cardInfo.accent || "#0F766E"}}
+      >
         <div className="exp-card-brand">
           {cardInfo.companyUrl ? (
             <a
@@ -20,7 +23,9 @@ export default function ExperienceCard({ cardInfo }) {
           ) : (
             <span className="exp-company-name">{cardInfo.company}</span>
           )}
-          {cardInfo.badge && <span className="exp-badge">{cardInfo.badge}</span>}
+          {cardInfo.badge && (
+            <span className="exp-badge">{cardInfo.badge}</span>
+          )}
         </div>
       </div>
 
@@ -32,7 +37,10 @@ export default function ExperienceCard({ cardInfo }) {
             className="exp-logo-img"
           />
         ) : (
-          <span className="exp-monogram" style={{ color: cardInfo.accent || "#0F766E" }}>
+          <span
+            className="exp-monogram"
+            style={{color: cardInfo.accent || "#0F766E"}}
+          >
             {cardInfo.monogram || cardInfo.company.slice(0, 2).toUpperCase()}
           </span>
         )}

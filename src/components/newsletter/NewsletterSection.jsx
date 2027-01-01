@@ -1,27 +1,27 @@
-import React, { useState } from "react";
-import { NOTES_API_BASE } from "../../portfolio";
+import React, {useState} from "react";
+import {NOTES_API_BASE} from "../../portfolio";
 import "./Newsletter.scss";
 
 export function useSubscribe(source, onSuccess) {
   const [email, setEmail] = useState("");
   const [website, setWebsite] = useState("");
   const [loading, setLoading] = useState(false);
-  const [status, setStatus] = useState({ kind: "", text: "" });
+  const [status, setStatus] = useState({kind: "", text: ""});
 
   const handleSubmit = async e => {
     e.preventDefault();
     const trimmed = email.trim();
     if (!trimmed || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(trimmed)) {
-      setStatus({ kind: "err", text: "Please enter a valid email address." });
+      setStatus({kind: "err", text: "Please enter a valid email address."});
       return;
     }
     setLoading(true);
-    setStatus({ kind: "", text: "" });
+    setStatus({kind: "", text: ""});
     try {
       const res = await fetch(`${NOTES_API_BASE}/subscribe`, {
         method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email: trimmed, source, website })
+        headers: {"Content-Type": "application/json"},
+        body: JSON.stringify({email: trimmed, source, website})
       });
       const data = await res.json();
       if (res.ok && data.ok) {
@@ -43,17 +43,20 @@ export function useSubscribe(source, onSuccess) {
         });
       }
     } catch {
-      setStatus({ kind: "err", text: "Network error. Please try again in a moment." });
+      setStatus({
+        kind: "err",
+        text: "Network error. Please try again in a moment."
+      });
     } finally {
       setLoading(false);
     }
   };
 
-  return { email, setEmail, website, setWebsite, loading, status, handleSubmit };
+  return {email, setEmail, website, setWebsite, loading, status, handleSubmit};
 }
 
 export default function NewsletterSection() {
-  const { email, setEmail, website, setWebsite, loading, status, handleSubmit } =
+  const {email, setEmail, website, setWebsite, loading, status, handleSubmit} =
     useSubscribe("section");
 
   return (
@@ -62,8 +65,8 @@ export default function NewsletterSection() {
         <div>
           <h2 className="newsletter-heading">Newsletter</h2>
           <p className="newsletter-copy">
-            Occasional emails when new Linux kernel internals notes, ML inference engine updates, or
-            research takeaways go up. No spam.
+            Occasional emails when new Linux kernel internals notes, ML
+            inference engine updates, or research takeaways go up. No spam.
           </p>
         </div>
 
@@ -90,12 +93,20 @@ export default function NewsletterSection() {
               autoComplete="email"
               aria-label="Email address"
             />
-            <button className="btn btn-primary" type="submit" disabled={loading}>
+            <button
+              className="btn btn-primary"
+              type="submit"
+              disabled={loading}
+            >
               {loading ? "Subscribing..." : "Subscribe"}
             </button>
           </div>
           {status.text && (
-            <div className={`newsletter-status ${status.kind}`} role="status" aria-live="polite">
+            <div
+              className={`newsletter-status ${status.kind}`}
+              role="status"
+              aria-live="polite"
+            >
               {status.text}
             </div>
           )}

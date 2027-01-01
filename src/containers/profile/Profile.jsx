@@ -1,14 +1,18 @@
-import React, { useEffect, useState } from "react";
-import { MapPin } from "lucide-react";
+import React, {useEffect, useState} from "react";
+import {MapPin} from "lucide-react";
 import "./Profile.scss";
 import SocialMedia from "../../components/socialMedia/SocialMedia.jsx";
 import DisplayLottie from "../../components/displayLottie/DisplayLottie.jsx";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { contactInfo } from "../../portfolio";
+import {contactInfo} from "../../portfolio";
 
 export default function Profile() {
-  const [avatarUrl, setAvatarUrl] = useState("https://avatars.githubusercontent.com/u/62683794?v=4");
-  const [bio, setBio] = useState("Software Engineer, DevSecOps enthusiast & AI Engineering Instructor.");
+  const [avatarUrl, setAvatarUrl] = useState(
+    "https://avatars.githubusercontent.com/u/62683794?v=4"
+  );
+  const [bio, setBio] = useState(
+    "Software Engineer, DevSecOps enthusiast & AI Engineering Instructor."
+  );
 
   useEffect(() => {
     fetch("/profile.json")
@@ -39,8 +43,16 @@ export default function Profile() {
           </div>
 
           <div className="contact-visual">
-            <img src={avatarUrl} alt="Atit Bimali" className="contact-avatar" loading="lazy" />
-            <DisplayLottie animationData={contactInfo.animation} className="contact-lottie" />
+            <img
+              src={avatarUrl}
+              alt="Atit Bimali"
+              className="contact-avatar"
+              loading="lazy"
+            />
+            <DisplayLottie
+              animationData={contactInfo.animation}
+              className="contact-lottie"
+            />
           </div>
         </div>
       </Reveal>

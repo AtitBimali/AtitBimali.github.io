@@ -1,5 +1,5 @@
 import React from "react";
-import { MotionConfig } from "framer-motion";
+import {MotionConfig} from "framer-motion";
 import "./App.scss";
 import Main from "./containers/Main.jsx";
 

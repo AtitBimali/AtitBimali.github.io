@@ -1,10 +1,10 @@
 import React from "react";
-import { ArrowRight, FileText, MapPin } from "lucide-react";
+import {ArrowRight, FileText, MapPin} from "lucide-react";
 import "./Greeting.scss";
 import SocialMedia from "../../components/socialMedia/SocialMedia.jsx";
 import DisplayLottie from "../../components/displayLottie/DisplayLottie.jsx";
 import Reveal from "../../components/reveal/Reveal.jsx";
-import { greeting } from "../../portfolio";
+import {greeting} from "../../portfolio";
 
 export default function Greeting() {
   if (!greeting.displayGreeting) return null;
@@ -41,7 +41,10 @@ export default function Greeting() {
         </Reveal>
 
         <Reveal delay={0.12} className="greeting-visual">
-          <DisplayLottie animationData={greeting.animation} className="greeting-lottie" />
+          <DisplayLottie
+            animationData={greeting.animation}
+            className="greeting-lottie"
+          />
         </Reveal>
       </div>
     </section>
