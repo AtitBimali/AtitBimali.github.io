@@ -1,32 +1,95 @@
-.project-title {
-  font-size: 52px;
-  font-weight: 400;
-  line-height: normal;
-}
-
-.startup-project-text img {
-  max-width: 100%;
-  height: auto;
-}
-
-.repo-cards-div-main {
+.repo-cards-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
-  gap: 1rem 1rem;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 24px;
 }
 
-/* Media Query */
-@media (max-width: 1380px) {
-  .project-title {
-    font-size: 40px;
+.oss-card {
+  height: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
+
+  &:hover {
+    color: var(--ink);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
   }
 }
-@media (max-width: 768px) {
-  .project-title {
-    font-size: 30px;
-    text-align: center;
+
+.oss-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--accent);
+}
+
+.oss-name {
+  font-family: var(--font-mono);
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--ink);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.oss-desc {
+  margin: 0;
+  font-size: 0.89rem;
+  color: var(--ink-muted);
+  line-height: 1.52;
+  flex: 1;
+}
+
+.oss-meta {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+}
+
+.oss-lang,
+.oss-stat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.oss-lang-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.oss-more {
+  margin-top: 28px;
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 1024px) {
+  .repo-cards-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-  .repo-cards-div-main {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+@media (max-width: 640px) {
+  .repo-cards-grid {
+    grid-template-columns: 1fr;
   }
 }

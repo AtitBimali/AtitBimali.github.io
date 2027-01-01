@@ -1,70 +1,75 @@
-/*Blog Cards Layout*/
-@import "../../_globalColor";
-
-.square {
-  width: 440px;
-  height: 430px;
-  background: $textColorDark;
-  border-radius: 4px;
-  box-shadow: 0px 20px 50px $darkBoxShadow;
-  -webkit-transition: all 0.3s ease;
-  -o-transition: all 0.3s ease;
-  transition: all 0.3s ease;
-  margin-top: 30px;
-}
-
-.square:hover {
-  box-shadow: 0 20px 40px $lightBoxShadow;
-}
-
-.blog-header-text {
-  font-size: 56px;
-  font-weight: 400;
-}
-
-.blog-subtitle {
-  text-transform: uppercase;
-}
-.blog-main-div > * {
-  flex: 1;
-  margin-bottom: 30px;
-}
-.blog-main-div {
-  display: flex;
-}
-.blog-image-div > img {
-  max-width: 100%;
-  height: auto;
-}
-.blog-text-div {
+.blogs-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(400px, 1fr));
-  gap: 32px;
-}
-.subTitle {
-  color: $subTitle;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
 }
 
-/* Media Query */
-@media (max-width: 1380px) {
-  .blog-header-text {
-    font-size: 40px;
+.blog-card {
+  height: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  color: var(--ink);
+  box-shadow: var(--shadow-sm);
+  transition:
+    border-color 0.16s ease,
+    box-shadow 0.16s ease,
+    transform 0.16s ease;
+
+  &:hover {
+    color: var(--ink);
+    border-color: var(--accent);
+    box-shadow: var(--shadow-md);
+    transform: translateY(-2px);
+
+    .blog-arrow {
+      color: var(--accent);
+      transform: translate(2px, -2px);
+    }
   }
 }
+
+.blog-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.blog-date {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  color: var(--ink-faint);
+}
+
+.blog-arrow {
+  color: var(--ink-faint);
+  transition:
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.blog-title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  font-weight: 700;
+  line-height: 1.32;
+  margin: 0;
+  color: var(--ink);
+}
+
+.blog-excerpt {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.56;
+  color: var(--ink-muted);
+}
+
 @media (max-width: 768px) {
-  .blog-header-text {
-    font-size: 30px;
-    text-align: center;
-  }
-  .blog-subtitle {
-    font-size: 16px;
-    line-height: normal;
-    text-align: center;
-  }
-}
-
-@media screen and (max-width: 480px) and (min-width: 300px) {
-  .blog-text-div {
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  .blogs-grid {
+    grid-template-columns: 1fr;
   }
 }

@@ -1,140 +1,138 @@
-/* Change this file to get your personal Portfolio */
+import allyLogo from "./assets/images/Ally Logo.png";
+import codeHimalayaLogo from "./assets/images/Code-Himalaya logo.png";
+import vidhyproLogo from "./assets/images/vidhy pro.jpg";
+import upworkLogo from "./assets/images/upwork.png";
+import techHimalayaLogo from "./assets/images/techhimalaya.png";
+import newSummitLogo from "./assets/images/new_summit_logo.jpg";
+import arnikoLogo from "./assets/images/arniko.jpg";
 
-// To change portfolio colors globally go to the  _globalColor.scss file
+import allyDashboard from "./assets/images/ally dashboard.png";
+import providhyImg from "./assets/images/providhy.png";
+import dblegalImg from "./assets/images/DBLegal.png";
+import nepalSportsImg from "./assets/images/nepal_sports.png";
 
-import emoji from "react-easy-emoji";
-import splashAnimation from "./assets/lottie/splashAnimation"; // Rename to your file name for custom animation
+import mlsaCert from "./assets/images/microsoft_student_ambassador.jpg";
+import awsCert from "./assets/images/aws_awsome.png";
+import msCert from "./assets/images/ms.png";
+import apisecCert from "./assets/images/aip_sec.png";
+import gatewayCert from "./assets/images/gateway_best_pracitces.png";
+import hackerrankCert from "./assets/images/HackerRank_PythonBasic.png";
+import pythonBeyondCert from "./assets/images/Python Beyond Basics_page.jpg";
+import pythonMasterCert from "./assets/images/Become a Python Master.jpg";
 
-// Splash Screen
+import landingPerson from "./assets/lottie/landingPerson.json";
+import codingPerson from "./assets/lottie/codingPerson.json";
+import emailAnimation from "./assets/lottie/email.json";
 
-const splashScreen = {
-  enabled: true, // set false to disable splash screen
-  animation: splashAnimation,
-  duration: 2000 // Set animation duration as per your animation
+export const NOTES_API_BASE = "https://notes.atitbimali.com.np/api";
+export const NOTES_URL = "https://notes.atitbimali.com.np";
+export const RESUME_URL = "/assets/Atit-Bimali-Resume.pdf";
+
+export const splashScreen = {
+  enabled: false
 };
 
-// Summary And Greeting Section
-
-const illustration = {
-  animated: true // Set to false to use static SVG
-};
-
-const greeting = {
+export const greeting = {
   username: "Atit Bimali",
-  title: "Hi all, I'm Atit",
-  subTitle: emoji(
-    "Skilled Python Developer 🚀 & DevSecOps enthusiast ♾ with experience in microservices, CI/CD pipelines, and cloud deployments. I aim to use my skills in backend development, containerization, and monitoring to contribute to innovative projects and help ensure secure and efficient application performance."
-  ),
-  resumeLink:
-    "https://drive.google.com/file/d/1DV-bhL0wNNMPG9pGWoEooxl3qFMxfHKa/view?usp=sharing", // Set to empty to hide the button
-  displayGreeting: true // Set false to hide this section, defaults to true
+  title: "Hi, I'm Atit",
+  subtitle:
+    "Software Engineer, DevSecOps Specialist, and AI Engineering Instructor based in Lalitpur, Nepal. Building secure backend systems and production AI workflows while going deeper into Linux kernel internals and custom ML inference engines.",
+  location: "Lalitpur, Nepal",
+  resumeLink: RESUME_URL,
+  notesLink: NOTES_URL,
+  animation: landingPerson,
+  displayGreeting: true
 };
 
-// Social Media Links
-
-const socialMediaLinks = {
+export const socialMediaLinks = {
   github: "https://github.com/AtitBimali",
   linkedin: "https://www.linkedin.com/in/atit-b-b237b4179/",
-  gmail: "atitbimali10@gmail.com",
-  facebook: "https://www.facebook.com/atit.bimali",
+  email: "atitbimali10@gmail.com",
   medium: "https://medium.com/@atitbimali10",
   stackoverflow: "https://stackoverflow.com/users/17767517/atit-bimali",
-  instagram: "https://www.instagram.com/atit_at_it/",
   twitter: "https://twitter.com/atit_tweets",
-
-  // Instagram, Twitter and Kaggle are also supported in the links!
-  // To customize icons and social links, tweak src/components/SocialMedia
-  display: true // Set true to display this section, defaults to false
+  instagram: "https://www.instagram.com/atit_at_it/",
+  facebook: "https://www.facebook.com/atit.bimali",
+  display: true
 };
 
-// Skills Section
-
-const skillsSection = {
-  title: "What I do",
-  subTitle:
-    "Python Developer & DevSecOps enthusiast specializing in backend development, microservices architecture, CI/CD automation, and cloud infrastructure management.",
-  skills: [
-    emoji(
-      "⚡ Develop secure and scalable backends, REST APIs, and microservices with seamless integration capabilities."
-    ),
-    emoji(
-      "⚡ Build and maintain CI/CD pipelines using Docker, Jenkins, GitLab, and Argo CD for continuous delivery."
-    ),
-    emoji(
-      "⚡ Implement monitoring solutions with Grafana, Prometheus, and Netdata for performance optimization."
-    ),
-    emoji(
-      "⚡ Apply security best practices including OWASP Top 10, vulnerability assessments, and code quality assurance."
-    )
-  ],
-
-  /* Make Sure to include correct Font Awesome Classname to view your icon
-https://fontawesome.com/icons?d=gallery */
-
-  softwareSkills: [
+export const currentFocus = {
+  title: "Current Focus",
+  subtitle: "What I am learning and building right now.",
+  items: [
     {
-      skillName: "html-5",
-      fontAwesomeClassname: "fab fa-html5"
+      label: "Deep Dive",
+      title: "Linux Kernel Internals",
+      description:
+        "Learning in depth how the kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
+      tags: ["Boot Process", "Process Management", "Filesystems", "Device Drivers", "Networking"],
+      primaryLink: {
+        label: "Read Notes",
+        url: "https://notes.atitbimali.com.np/linux-kernel-internal"
+      },
+      repoUrl: "https://github.com/AtitBimali/linux-kernel-internal"
     },
     {
-      skillName: "JavaScript",
-      fontAwesomeClassname: "fab fa-js"
-    },
-    {
-      skillName: "python",
-      fontAwesomeClassname: "fab fa-python"
-    },
-    {
-      skillName: "sql-database",
-      fontAwesomeClassname: "fas fa-database"
-    },
-    {
-      skillName: "aws",
-      fontAwesomeClassname: "fab fa-aws"
-    },
-    {
-      skillName: "firebase",
-      fontAwesomeClassname: "fas fa-fire"
-    },
-    {
-      skillName: "jenkins",
-      fontAwesomeClassname: "fab fa-jenkins"
-    },
-    {
-      skillName: "linux",
-      fontAwesomeClassname: "fab fa-linux"
-    },
-    {
-      skillName: "docker",
-      fontAwesomeClassname: "fab fa-docker"
-    },
-    {
-      skillName: "apache2",
-      fontAwesomeClassname: "fas fa-feather"
-    },
-    {
-      skillName: "git",
-      fontAwesomeClassname: "fab fa-git-alt"
+      label: "Active Build",
+      title: "Custom ML Inference Engine",
+      description:
+        "Building my own machine learning inference engine to run a specific AI model on specific target hardware in a highly optimized way.",
+      tags: ["Hardware Optimization", "Memory Layout", "Quantization", "Low-Overhead Runtime"],
+      primaryLink: {
+        label: "Follow Updates",
+        url: "#newsletter"
+      },
+      repoUrl: "https://github.com/AtitBimali"
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
-// Education Section
+export const skillsSection = {
+  title: "What I Do",
+  subtitle:
+    "Full-stack software engineering, secure cloud infrastructure, and applied AI systems.",
+  animation: codingPerson,
+  skills: [
+    "Build scalable backend services and microservices in Python (Django, FastAPI), Go (sqlc, Protobuf), and Node.js.",
+    "Architect production AI workflows: RAG pipelines, vector stores, MCP tool servers, LangGraph agents, and evaluation suites.",
+    "Automate CI/CD and cloud infrastructure across Azure, AWS, Cloudflare Workers, Docker, Kubernetes, Jenkins, and Argo CD.",
+    "Enforce security and observability with OWASP standards, VAPT remediation, Burp Suite, SonarQube, Prometheus, and Grafana."
+  ],
+  skillGroups: [
+    {
+      title: "Languages & Systems",
+      items: ["Python 3", "Go", "JavaScript", "TypeScript", "C / C++", "Linux / Bash", "Protobuf"]
+    },
+    {
+      title: "AI & ML",
+      items: ["RAG", "LangGraph", "MCP Servers", "RAGAS", "Azure AI Foundry", "Inference Optimization"]
+    },
+    {
+      title: "Backend & Data",
+      items: ["Django / DRF", "FastAPI", "Flask", "Next.js", "PostgreSQL", "sqlc", "Redis", "Celery", "MongoDB"]
+    },
+    {
+      title: "Cloud, DevOps & Security",
+      items: ["Azure", "AWS", "Cloudflare Workers", "Docker", "Kubernetes", "Jenkins", "Argo CD", "Prometheus", "Grafana", "OWASP"]
+    }
+  ],
+  display: true
+};
 
-const educationInfo = {
-  display: true, // Set false to hide this section, defaults to true
+export const educationInfo = {
+  display: true,
   schools: [
     {
       schoolName: "Tribhuvan University",
-      logo: require("./assets/images/new_summit_logo.jpg"),
-      subHeader: "Bachelors of Science in Computer Science",
+      logo: newSummitLogo,
+      subHeader: "BSc in Computer Science & Information Technology (BSc CSIT)",
       duration: "March 2021 - April 2025",
-      desc: "New Summit College, Shantinagar, Kathmandu"
+      desc: "New Summit College, Kathmandu, Nepal"
     },
     {
       schoolName: "Arniko College",
-      logo: require("./assets/images/arniko.jpg"),
+      logo: arnikoLogo,
       subHeader: "+2 Science",
       duration: "August 2018 - December 2020",
       desc: "Biratnagar, Morang"
@@ -142,398 +140,355 @@ const educationInfo = {
   ]
 };
 
-// Your top 3 proficient stacks/tech experience
-
-const techStack = {
-  viewSkillBars: true, //Set it to true to show Proficiency Section
+export const workExperiences = {
+  display: true,
   experience: [
     {
-      Stack: "Software Development", //Insert stack or technology you have experience in
-      progressPercentage: "90%" //Insert relative proficiency in percentage
-    },
-    {
-      Stack: "DevOps",
-      progressPercentage: "40%"
-    },
-    {
-      Stack: "Security, Networking",
-      progressPercentage: "25%"
-    }
-  ],
-  displayCodersrank: true // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
-};
-
-// Work experience section
-
-const workExperiences = {
-  display: true, //Set it to true to show workExperiences Section
-  experience: [
-    {
-      role: "Founding Engineer",
-      company: "Ally Solutions",
-      companylogo: require("./assets/images/Ally Logo.png"),
-      date: "January 2025 – Present",
-      desc: "Building AI-powered voice and chat applications with Python and Next.js.",
+      role: "AI Engineering & ML Instructor",
+      company: "Saarathi Academy",
+      companyUrl: "https://saarathiacademy.com.np/",
+      monogram: "SA",
+      accent: "#0F766E",
+      badge: "Part-time",
+      date: "Dec 2026 - Present",
+      location: "Kathmandu, Nepal",
       descBullets: [
-        "Integrated Azure Communication Services and Amazon Connect for real-time voice and chat features.",
-        "Connected AI agents with CRM systems, booking platforms, and ticketing systems.",
-        "Managing cloud infrastructure and deployments on Azure."
+        "Delivering an intensive 12-week curriculum (TR-10) covering Python, classical ML, deep learning, NLP, and transformer architectures.",
+        "Teaching production RAG pipelines, vector stores, and evaluation with RAGAS alongside MCP tool servers, Mem0 memory, and LangGraph workflows.",
+        "Conducting line-by-line code reviews, OWASP prompt-injection defense training, and Dockerized FastAPI deployment with observability tracing."
       ]
     },
     {
-      role: "LLM Trainer (Contract)",
-      company: "Turing",
-      companylogo: require("./assets/images/turing logo.avif"),
-      date: "September 2025 – November 2025",
-      desc: "Created competitive programming problems to evaluate LLM reasoning and solution validity.",
+      role: "Software Engineer",
+      company: "N&S Partners",
+      companyUrl: "https://www.nsp-inc.com/",
+      monogram: "N&S",
+      accent: "#1E3A5F",
+      badge: "Remote",
+      date: "May 2026 - Oct 2026",
+      location: "Tokyo, Japan",
       descBullets: [
-        "Assessed LLM outputs for valid brute-force solutions while failing optimal approaches.",
-        "Submitted structured evaluations via Google Colab with problem analysis and response comparison.",
-        "Evaluated LLM responses from GitHub issues and PRs on algorithm optimization and security."
+        "Architected and maintained backend services for Vsai.com, a high-traffic platform connecting fans with VTubers.",
+        "Engineered microservices using Go, PostgreSQL, sqlc, and Protocol Buffers (Protobuf) APIs.",
+        "Automated deployments on eApps and Cloudflare Workers with Japanese payment gateways, centralized logging, and real-time dashboards."
+      ]
+    },
+    {
+      role: "Founding Engineer",
+      company: "Ally Solutions",
+      companyUrl: "https://www.allysolutions.ai/",
+      companylogo: allyLogo,
+      accent: "#0D9488",
+      badge: "Remote",
+      date: "Jan 2025 - Apr 2026",
+      location: "Boca Raton, FL, USA",
+      descBullets: [
+        "Architected full-stack AI-driven applications using Python, Next.js, and modern reactive frameworks.",
+        "Integrated real-time voice and chat pipelines using Azure Communication Services and Amazon Connect connected to enterprise CRM, booking, and ticketing systems.",
+        "Managed Microsoft Azure cloud infrastructure and partnered with AI research teams to embed task automation into production."
+      ]
+    },
+    {
+      role: "LLM Trainer",
+      company: "Turing",
+      companyUrl: "https://www.turing.com/",
+      monogram: "T",
+      accent: "#334155",
+      badge: "Contract",
+      date: "Sep 2025 - Nov 2025",
+      location: "Remote",
+      descBullets: [
+        "Designed National Olympiad in Informatics (NOI) competitive programming benchmarks to evaluate LLM reasoning and code validity.",
+        "Delivered structured evaluations in Google Colab covering problem analysis, complexity trade-offs, and comparative LLM benchmarking.",
+        "Labeled and assessed LLM-generated code for open-source GitHub pull requests and issues covering algorithm optimization, security, and DevOps."
       ]
     },
     {
       role: "Software Engineer",
       company: "Code Himalaya",
-      companylogo: require("./assets/images/Code-Himalaya logo.png"),
-      date: "December 2024 – March 2025",
-      desc: "API development for TrustAML, an AML/CFT solution for banks and financial institutions.",
+      companyUrl: "https://codehimalaya.com/",
+      companylogo: codeHimalayaLogo,
+      accent: "#1D4ED8",
+      date: "Dec 2024 - Mar 2025",
+      location: "Lalitpur, Nepal",
       descBullets: [
-        "Deployed JavaScript and Python applications on bank infrastructure.",
-        "Resolved vulnerabilities identified during VAPT, strengthening application security.",
-        "Mentored junior developers and conducted code reviews."
+        "Designed and integrated enterprise APIs for TrustAML, an AML/CFT compliance platform for banks and financial institutions.",
+        "Managed secure on-premise banking deployments of Python and JavaScript applications.",
+        "Resolved critical vulnerabilities uncovered during institutional VAPT audits and mentored junior engineers."
       ]
     },
     {
-      role: "Python Developer, DevOps Engineer",
+      role: "Python Developer & DevOps Engineer",
       company: "Vidhypro",
-      companylogo: require("./assets/images/vidhy pro.jpg"),
-      date: "September 2022 – December 2024",
-      desc: "Architected JWT-based RBAC system for multi-tenant ERP solution using Django.",
+      companyUrl: "https://vidhypro.com/",
+      companylogo: vidhyproLogo,
+      accent: "#0369A1",
+      date: "Sep 2022 - Dec 2024",
+      location: "Lalitpur, Nepal",
       descBullets: [
-        "Managed VPC/VPS services hosting Python and JavaScript applications.",
-        "Built CI/CD pipelines using Docker, Nginx, Apache, Jenkins, and Git.",
-        "Implemented OWASP security standards, reducing security breaches by 50%.",
-        "Integrated Grafana, cAdvisor, and Prometheus for real-time monitoring."
+        "Engineered a multi-tenant JWT-based RBAC system in Django REST Framework with IRD-compliant activity logging using Celery and Redis.",
+        "Automated CI/CD pipelines across Linux VPS hosts with Jenkins, Docker, Nginx, Apache, and Git behind load balancers.",
+        "Spearheaded ERP microservices transformation and enforced OWASP standards with Burp Suite and SonarQube, reducing security breaches by 50%.",
+        "Deployed Prometheus, Grafana Cloud, and cAdvisor observability with real-time Slack webhooks."
       ]
     },
     {
-      role: "Django & Flask Developer (Contract)",
+      role: "Django & Flask Developer",
       company: "Supercomm IT",
-      companylogo: require("./assets/images/upwork.png"),
-      date: "January 2023 – May 2023",
-      desc: "Migrated codebase from Flask to Django, enhancing scalability and performance.",
+      companylogo: upworkLogo,
+      accent: "#15803D",
+      badge: "Contract",
+      date: "Jan 2023 - May 2023",
+      location: "Thailand (Remote)",
       descBullets: [
-        "Resolved race conditions with security and database teams.",
-        "Implemented third-party API integrations to extend functionality."
+        "Migrated core backend codebase from Flask to Django, improving maintainability and scaling.",
+        "Partnered with security and database teams to resolve critical race conditions and concurrency bugs.",
+        "Implemented custom third-party API integrations to expand platform capabilities."
       ]
     },
     {
-      role: "Remote Backend Developer (Contract)",
+      role: "Remote Backend Developer",
       company: "Tech Himalayan",
-      companylogo: require("./assets/images/techhimalaya.png"),
-      date: "2022 – January 2023",
-      desc: "Created RESTful APIs for an all-in-one sports application.",
+      companyUrl: "https://techhimalaya.com/",
+      companylogo: techHimalayaLogo,
+      accent: "#B45309",
+      badge: "Contract",
+      date: "2022 - Jan 2023",
+      location: "Chitwan, Nepal",
       descBullets: [
-        "Designed databases optimized for the business model.",
-        "Managed CI/CD pipelines for seamless software delivery.",
-        "Developed test cases and assisted React & Flutter integrations."
+        "Designed low-latency RESTful APIs and optimized relational database models for a multi-sport platform.",
+        "Maintained staging and production CI/CD pipelines and comprehensive test suites.",
+        "Supported API integrations across React and Flutter frontend clients."
       ]
     },
     {
       role: "Freelance Web Developer",
       company: "Fiverr & Upwork",
-      companylogo: require("./assets/images/upwork.png"),
-      date: "2021 – 2024",
-      desc: "Developed AI-powered HRMS and CRM systems with custom web applications."
+      companylogo: upworkLogo,
+      accent: "#0F766E",
+      date: "2021 - 2024",
+      location: "Remote",
+      descBullets: [
+        "Engineered custom web applications, including AI-integrated HRMS and CRM tools, for global clients.",
+        "Delivered end-to-end full-stack solutions and complex third-party API integrations."
+      ]
     }
   ]
 };
 
-/* Your Open Source Section to View Your Github Pinned Projects
-To know how to get github key look at readme.md */
-
-const openSource = {
-  showGithubProfile: "true", // Set true or false to show Contact profile using Github, defaults to true
-  display: true // Set false to hide this section, defaults to true
+export const researchSection = {
+  display: true,
+  title: "Research",
+  projectTitle: "Beyond Prompting: Evaluating Consequence-Aware AI in Enterprise Decision-Making",
+  period: "October 2026 - Present",
+  summary:
+    "Independent research investigating whether adding an explicit consequence-evaluation stage into LLM workflows improves the quality, factual grounding, and reliability of AI-assisted enterprise decisions.",
+  bullets: [
+    "Designing controlled experiments measuring downstream consequence identification, decision quality, factual accuracy, and uncertainty handling.",
+    "Building a research prototype using React, FastAPI, PostgreSQL, and Microsoft Azure AI Foundry.",
+    "Developing structured scenario testing, experiment logging, and comparative evaluation metrics."
+  ],
+  tags: ["React", "FastAPI", "PostgreSQL", "Azure AI Foundry", "LLM Evaluation"]
 };
 
-// Some big projects you have worked on
-
-const bigProjects = {
+export const bigProjects = {
   title: "My Projects",
-  subtitle: "PERSONAL SAAS APPLICATIONS AND COMPANIES I'VE HELPED BUILD",
+  subtitle: "Selected software products, platforms, and open-source work.",
   projects: [
     {
-      image: require("./assets/images/ally dashboard.png"),
+      image: allyDashboard,
       projectName: "Ally Solutions Dashboard",
-      projectDesc: "Voice and chat analytics dashboard for AI-powered customer interactions",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://allysolutions.ai/"
-        }
-      ]
+      projectDesc: "Voice and chat analytics dashboard for AI-powered customer interactions.",
+      tags: ["Python", "Next.js", "Azure"],
+      footerLink: [{ name: "Visit Website", url: "https://allysolutions.ai/" }]
     },
     {
-      image: require("./assets/images/creator crush dashboard.png"),
-      projectName: "CreatorCrush Founder",
-      projectDesc: "Tinder like Platform for connecting creators and brands",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://creatorcrush.digital/"
-        }
-      ]
+      projectName: "AutoQuote",
+      projectDesc:
+        "AI-powered B2B sales proposal and quotation software with automated document creation, Google Drive context ingestion, embeddable quote widgets, and WhatsApp bot quotes.",
+      tags: ["AI", "B2B SaaS", "Integrations"],
+      footerLink: [{ name: "Visit Website", url: "https://www.autoquote.digital/" }]
     },
     {
-      image: require("./assets/images/tastymonials dashboard.png"),
-      projectName: "TastyMonials Founder",
-      projectDesc: "Testimonial collection and management platform",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://www.tastymonials.digital/"
-        }
-      ]
-    },
-    {
-      image: require("./assets/images/providhy.png"),
+      image: providhyImg,
       projectName: "Providhy ERP",
-      projectDesc: "Business Management SAAS",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://providhy.com/"
-        }
-        //  you can add extra buttons here.
-      ]
+      projectDesc: "Multi-tenant business management ERP platform built on microservices.",
+      tags: ["Django", "Docker", "PostgreSQL"],
+      footerLink: [{ name: "Visit Website", url: "https://providhy.com/" }]
     },
     {
-      image: require("./assets/images/DBLegal.png"),
+      image: dblegalImg,
       projectName: "DBLegal CRM",
-      projectDesc: "Customer Relationship Management System",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://dblegalcrm.azurewebsites.net/"
-        }
-      ]
+      projectDesc: "Customer relationship management system deployed on Azure.",
+      tags: ["CRM", "Azure", "Web App"],
+      footerLink: [{ name: "Visit Website", url: "https://dblegalcrm.azurewebsites.net/" }]
     },
     {
-      image: require("./assets/images/nepal_sports.png"),
+      image: nepalSportsImg,
       projectName: "Nepal Sports",
-      projectDesc: "All about sports ⚽🏏",
+      projectDesc: "Multi-sport web and mobile backend platform.",
+      tags: ["REST API", "CI/CD"],
+      footerLink: [{ name: "Visit Website", url: "https://nepalsportz.com/" }]
+    },
+    {
+      projectName: "linux-kernel-internal",
+      projectDesc:
+        "Study notes on how the Linux kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
+      tags: ["Linux", "Kernel", "Markdown"],
       footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://nepalsportz.com/"
-        }
+        { name: "Read Notes", url: "https://notes.atitbimali.com.np/linux-kernel-internal" },
+        { name: "GitHub", url: "https://github.com/AtitBimali/linux-kernel-internal" }
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
-// Achievement Section
-// Include certificates, talks etc
+export const openSource = {
+  title: "Open Source Projects",
+  display: true
+};
 
-const achievementSection = {
-  title: emoji("Achievements And Certifications 🏆 "),
-  subtitle: "Achievements, Certifications & Award Letters",
+export const notesSection = {
+  title: "Notes",
+  display: true,
+  fallbackRepos: [
+    {
+      name: "linux-kernel-internal",
+      description:
+        "Notes on how the Linux kernel works internally: boot process, process management, filesystems, device drivers, and networking.",
+      notesUrl: "https://notes.atitbimali.com.np/linux-kernel-internal",
+      githubUrl: "https://github.com/AtitBimali/linux-kernel-internal",
+      markdownCount: 0,
+      recentFiles: []
+    }
+  ]
+};
 
+export const achievementSection = {
+  title: "Achievements & Certifications",
+  subtitle: "Certifications, credentials, and recognition.",
   achievementsCards: [
     {
       title: "Microsoft Student Ambassador",
-      subtitle: "For completion of Microsoft Learn AI Skills Challenge.",
-      image: require("./assets/images/microsoft_student_ambassador.jpg"),
-      imageAlt: "Python Basics HackerRank Atit",
+      subtitle: "Microsoft Learn AI Skills Challenge & Student Ambassador credential.",
+      image: mlsaCert,
+      imageAlt: "Microsoft Learn Student Ambassador certificate",
       footerLink: [
         {
-          name: "view certificate",
-          url: "https://mvp.microsoft.com/studentambassadors/certificate/1b878bdd-93df-463e-92b4-558496f308eb"
-        }
-      ]
-    },
-    {
-      title: "AWS awsome day",
-      subtitle: "Awarded for attending the AWS aswome day online conference",
-      image: require("./assets/images/aws_awsome.png"),
-      imageAlt: "Python Basics HackerRank Atit",
-      footerLink: [
-        {
-          name: "view certificate",
+          name: "View Certificate",
           url: "https://drive.google.com/file/d/1_0SWgj9gN1Ad6fMl2fcLG2dJ3P1ph8bv/view?usp=sharing"
         }
       ]
     },
     {
-      title: "MS AZ-400 ",
-      subtitle: "Manage infrastructure as code using Azure and DSC",
-      image: require("./assets/images/ms.png"),
-      imageAlt: "ms Az-400",
+      title: "Azure Infrastructure as Code (IaC)",
+      subtitle: "Managing infrastructure as code using Azure and DSC.",
+      image: msCert,
+      imageAlt: "Azure Infrastructure as Code achievement",
       footerLink: [
         {
-          name: "view achievement",
-          url: "https://learn.microsoft.com/en-us/users/atitbimali-1360/"
+          name: "View Achievement",
+          url: "https://learn.microsoft.com/en-us/users/atitbimali-1360/achievements/ny9pt9hf"
         }
       ]
     },
     {
-      title: "API Security Fundamentals by APIsec University",
-      subtitle: "API Security and Risk Mitigation",
-      image: require("./assets/images/aip_sec.png"),
-      imageAlt: "APISec Fundamentals",
+      title: "API Security Fundamentals",
+      subtitle: "APISec University certification in API security and risk mitigation.",
+      image: apisecCert,
+      imageAlt: "APISec Fundamentals badge",
       footerLink: [
         {
-          name: "view certificate",
+          name: "View Badge",
           url: "https://www.credly.com/badges/8867e327-420c-4bd7-be5e-44c7b5a4ff1a/public_url"
         }
       ]
     },
     {
       title: "API Gateway Security Best Practices",
-      subtitle: "Role and best practices of API Gateways in API security",
-      image: require("./assets/images/gateway_best_pracitces.png"),
-      imageAlt: "API Gateway best practices",
+      subtitle: "Role and best practices of API gateways in API security.",
+      image: gatewayCert,
+      imageAlt: "API Gateway Security badge",
       footerLink: [
         {
-          name: "view certificate",
+          name: "View Badge",
           url: "https://www.credly.com/badges/ef560bd9-5c9d-4996-ad0b-3708c0ca1f02/public_url"
         }
       ]
     },
-
     {
-      title: "HackerRank Python Basics",
-      subtitle: "Certification for completion of problem solving using Python",
-      image: require("./assets/images/HackerRank_PythonBasic.png"),
-      imageAlt: "Python Basics HackerRank Atit",
+      title: "AWS AWSome Day",
+      subtitle: "Certificate for completing the AWS AWSome Day online conference.",
+      image: awsCert,
+      imageAlt: "AWS AWSome Day certificate",
       footerLink: [
         {
-          name: "view certificate",
-          url: "https://drive.google.com/file/d/1NEACqvAM6N1xJinbYLXi6rrBzAJ8uHIX/view?usp=sharing"
+          name: "View Certificate",
+          url: "https://drive.google.com/file/d/19sBf8XZ2tWJKwIUWF5GtEw_sjchhoEPQ/view"
+        }
+      ]
+    },
+    {
+      title: "HackerRank Python Problem-Solving",
+      subtitle: "Certification for problem solving using Python.",
+      image: hackerrankCert,
+      imageAlt: "HackerRank Python certificate",
+      footerLink: [
+        {
+          name: "View Certificate",
+          url: "https://drive.google.com/file/d/1NEACqvAM6N1xJinbYLXi6rrBzAJ8uHIX/view"
         }
       ]
     },
     {
       title: "Python Beyond Basics",
-      subtitle:
-        "Certification for completion of python advance concepts like OOP",
-      image: require("./assets/images/Python Beyond Basics_page.jpg"),
-      imageAlt: "Python beyond basics atit",
+      subtitle: "Advanced Python concepts including object-oriented programming.",
+      image: pythonBeyondCert,
+      imageAlt: "Python Beyond Basics certificate",
       footerLink: [
         {
-          name: "view certificate",
+          name: "View Certificate",
           url: "https://drive.google.com/file/d/1gVJCOYq5JbQ3GVoMYiDcOJaDgcCEzTtY/view?usp=sharing"
         }
       ]
     },
-
     {
-      title: "Python Master",
-      subtitle: "Completed Certifcation from Programiz for mastering Python3",
-      image: require("./assets/images/Become a Python Master.jpg"),
-      imageAlt: "python master atit",
+      title: "Python Master Certification",
+      subtitle: "Completed Python 3 mastery certification from Programiz.",
+      image: pythonMasterCert,
+      imageAlt: "Python Master certificate",
       footerLink: [
         {
-          name: "view certificate",
-          url: "https://drive.google.com/file/d/1cVMYbcWuPF6ueIjxhc8c-WihDmS7j6SJ/view?usp=sharing"
+          name: "View Certificate",
+          url: "https://drive.google.com/file/d/1cVMYbcWuPF6ueIjxhc8c-WihDmS7j6SJ/view"
         }
       ]
     }
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
-// Blogs Section
-
-const blogSection = {
+export const blogSection = {
   title: "Blogs",
-  subtitle:
-    "With Love for Developing cool stuff, I love to write and teach others what I have learnt.",
-  displayMediumBlogs: "true", // Set true to display fetched medium blogs instead of hardcoded ones
-  blogs: [],
-  display: true // Set false to hide this section, defaults to true
+  subtitle: "Writing about backend engineering, security, and developer tooling.",
+  display: true
 };
 
-// Talks Sections
-
-const talkSection = {
-  title: "Let's Connect",
-  subtitle: emoji(
-    "I LOVE TO SHARE MY LIMITED KNOWLEDGE AND GET A SPEAKER BADGE 😅"
-  ),
-
-  talks: [
-    {
-      title: "Contributing to OSS",
-      subtitle: "Let's connect",
-      slides_url: "https://github.com/AtitBimali",
-      event_url: "https://www.linkedin.com/in/atit-b-b237b4179/"
-    }
-  ],
-  display: true // Set false to hide this section, defaults to true
-};
-
-// Podcast Section
-
-const podcastSection = {
-  title: emoji("Podcast 🎙️"),
-  subtitle: "I LOVE LISTENING TO PODCASTS, HERE'S SOME OF MY FAVOURITE ONES",
-
-  // Please Provide with Your Podcast embeded Link
+export const podcastSection = {
+  title: "Podcast",
+  subtitle: "A few shows and episodes I enjoy listening to.",
   podcast: [
     "https://open.spotify.com/embed/show/2q5GOLTmNGpHYmrrZ0Ik73?utm_source=generator&theme=0",
-
     "https://open.spotify.com/embed/episode/552E9TiZVFgJysG8mt207A?utm_source=generator"
   ],
-  display: true // Set false to hide this section, defaults to true
+  display: true
 };
 
-// Resume Section
-const resumeSection = {
-  title: "Resume",
-  subtitle: "Feel free to download my resume",
-
-  // Please Provide with Your Podcast embeded Link
-  display: true // Set false to hide this section, defaults to true
-};
-
-const contactInfo = {
-  title: emoji("Contact Me ☎️"),
-  subtitle:
-    "Discuss a project or just want to say hi? My Inbox is open for all.",
-  number: "+9779824393773",
-  email_address: "atitbimali10@gmail.com"
-};
-
-// Twitter Section
-
-const twitterDetails = {
-  userName: "atit_tweets", //Replace "twitter" with your twitter username without @
-  display: false // Set true to display this section, defaults to false
-};
-
-const isHireable = true; // Set false if you are not looking for a job. Also isHireable will be display as Open for opportunities: Yes/No in the GitHub footer
-
-export {
-  illustration,
-  greeting,
-  socialMediaLinks,
-  splashScreen,
-  skillsSection,
-  educationInfo,
-  techStack,
-  workExperiences,
-  openSource,
-  bigProjects,
-  achievementSection,
-  blogSection,
-  talkSection,
-  podcastSection,
-  contactInfo,
-  twitterDetails,
-  isHireable,
-  resumeSection
+export const contactInfo = {
+  title: "Get in Touch",
+  subtitle: "Discuss a project, research collaboration, or just say hi.",
+  location: "Lalitpur, Nepal",
+  email: "atitbimali10@gmail.com",
+  animation: emailAnimation
 };

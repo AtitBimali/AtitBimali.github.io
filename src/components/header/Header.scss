@@ -1,194 +1,148 @@
-@import "../../_globalColor";
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 120;
+  background: color-mix(in srgb, var(--bg) 88%, transparent);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--border);
+  transition: transform 0.24s ease;
 
-/*React-headroom*/
-.headroom-wrapper {
-  max-height: 100px;
+  &.is-hidden {
+    transform: translateY(-102%);
+  }
 }
 
-/* header */
-
-.dark-menu {
-  background-color: $darkBackground !important;
-  color: $textColorDark;
+.header-inner {
+  max-width: 1180px;
+  height: 68px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
 }
 
-.dark-menu li a {
-  color: $textColorDark !important;
+.brand-wordmark {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: var(--ink);
+  white-space: nowrap;
+
+  &:hover {
+    color: var(--accent);
+  }
 }
 
-.dark-menu li a:hover {
-  background-color: $buttonColor !important;
+.brand-bracket {
+  font-family: var(--font-mono);
+  font-size: 0.95rem;
+  color: var(--accent);
 }
 
-.header {
-  background-color: $lightBackground1;
-  max-width: 100%;
-  padding: 15px 20px;
-  margin: 0px auto;
+.brand-name {
+  font-family: "Agustina Regular", var(--font-display);
+  font-size: 1.55rem;
+  padding: 0 4px;
+  font-weight: 400;
 }
 
-.header ul {
-  margin: 0;
-  padding: 0;
-  list-style: none;
-  overflow: hidden;
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 22px;
 }
 
-.grey-color {
-  color: $subTitle;
+.nav-link {
+  color: var(--ink-muted);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 6px 2px;
+  position: relative;
+
+  &::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transition: transform 0.16s ease;
+  }
+
+  &:hover {
+    color: var(--ink);
+
+    &::after {
+      transform: scaleX(1);
+    }
+  }
 }
 
-.header li a {
-  display: block;
-  padding: 15px 20px;
-  color: $textColor;
-  text-decoration: none;
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
 
-.header li a:hover,
-.header .menu-btn:hover {
-  background-color: $headerHoverBG;
-}
-
-.header .logo {
-  display: block;
-  flex: none;
-  float: left;
-  font-size: 1.5em;
-  text-decoration: none;
-  margin-top: 10px;
-  line-height: normal;
-}
-
-.header .logo-name {
-  font-family: "Agustina Regular";
-  font-weight: bold;
-  font-variant-ligatures: no-common-ligatures;
-  -webkit-font-variant-ligatures: no-common-ligatures;
-  padding: 0 10px;
-}
-
-/* menu */
-
-.header .menu {
-  clear: both;
-  max-height: 0;
-  transition: max-height 0.2s ease-out;
-}
-
-/* menu icon */
-
-.header .menu-icon {
+.theme-btn,
+.menu-btn {
+  width: 38px;
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--bg-elevated);
+  color: var(--ink);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   cursor: pointer;
-  display: inline-block;
-  float: right;
-  padding: 28px 20px;
-  position: relative;
-  user-select: none;
+  transition:
+    border-color 0.15s ease,
+    background-color 0.15s ease;
+
+  &:hover {
+    border-color: var(--border-strong);
+    background: var(--bg-subtle);
+  }
 }
 
-.header .menu-icon .navicon {
-  background: $iconBackground;
-  display: block;
-  height: 2px;
-  position: relative;
-  transition: background 0.2s ease-out;
-  width: 18px;
-}
-
-.header .menu-icon .navicon-dark {
-  background: $textColorDark;
-}
-
-.header .menu-icon .navicon:before,
-.header .menu-icon .navicon:after {
-  background: $iconBackground;
-  content: "";
-  display: block;
-  height: 100%;
-  position: absolute;
-  transition: all 0.2s ease-out;
-  width: 100%;
-}
-
-.header .menu-icon .navicon-dark:before,
-.header .menu-icon .navicon-dark:after {
-  background: $textColorDark !important;
-  content: "";
-  display: block;
-  height: 100%;
-  position: absolute;
-  transition: all 0.2s ease-out;
-  width: 100%;
-}
-
-.header .menu-icon .navicon:before {
-  top: 5px;
-}
-
-.header .menu-icon .navicon:after {
-  top: -5px;
-}
-
-/* menu btn */
-
-.header .menu-btn {
+.menu-btn {
   display: none;
 }
 
-.header .menu-btn:checked ~ .menu {
-  max-height: 486px;
+.mobile-drawer {
+  border-top: 1px solid var(--border);
+  background: var(--bg-elevated);
+  padding: 12px 24px 20px;
+  display: flex;
+  flex-direction: column;
 }
 
-.header .menu-btn:checked ~ .menu-icon .navicon {
-  background: transparent !important;
+.mobile-link {
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  color: var(--ink);
+  font-weight: 500;
 }
 
-.header .menu-btn:checked ~ .menu-icon .navicon:before {
-  transform: rotate(-45deg);
+.mobile-sub-btn {
+  margin-top: 14px;
+  align-self: flex-start;
 }
 
-.header .menu-btn:checked ~ .menu-icon .navicon:after {
-  transform: rotate(45deg);
-}
-
-.header .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:before,
-.header .menu-btn:checked ~ .menu-icon:not(.steps) .navicon:after {
-  top: 0;
-}
-
-/* 48em = 768px */
-
-@media (min-width: 48em) {
-  .header li {
-    float: left;
-  }
-  .header {
-    display: flex;
-    flex-wrap: nowrap; /* Prevent wrapping */
-    align-items: center;
-    justify-content: space-between;
-  }
-  .header .logo {
-    margin-top: 0; /* Align logo properly */
-    white-space: nowrap; /* Prevent logo text wrap */
-  }
-  .header .menu {
-    max-height: none;
-    display: flex;
-    flex-wrap: nowrap; /* Prevent menu items wrap */
-  }
-  .header .menu-icon {
+@media (max-width: 900px) {
+  .desktop-nav,
+  .header-subscribe {
     display: none;
   }
-}
 
-@media (max-width: 1024px) and (min-width: 768px) {
-  .header li a {
-    padding: 15px 10px; /* Reduce padding on smaller screens */
-    font-size: 14px;
-  }
-  .header .logo {
-    font-size: 1.2rem; /* Slightly smaller logo */
+  .menu-btn {
+    display: inline-flex;
   }
 }

@@ -1,64 +1,95 @@
-@import "../../_globalColor";
+.skills-top-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: 44px;
+  align-items: center;
+  margin-bottom: 36px;
+}
 
-.skills-main-div {
+.skills-visual {
   display: flex;
+  justify-content: center;
+}
+
+.skills-lottie {
   width: 100%;
-  overflow: hidden;
+  max-width: 420px;
 }
 
-.skills-text-div {
-  margin-left: 50px;
+.skills-bullet-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+
+  li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: var(--ink-muted);
+    font-size: 0.97rem;
+    line-height: 1.58;
+  }
 }
 
-.skills-main-div > * {
-  flex: 1;
-  margin-bottom: 30px;
+.skill-check {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 3px;
 }
 
-.skills-image-div > img {
-  max-width: 100%;
-  height: auto;
+.skill-groups-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
 }
 
-.skills-heading {
-  font-size: 56px;
-  font-weight: 400;
-}
-.subTitle {
-  color: $subTitle;
+.skill-group-card {
+  height: 100%;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px;
+  box-shadow: var(--shadow-sm);
 }
 
-/* Media Query */
-@media (max-width: 1380px) {
-  .skills-heading {
-    font-size: 40px;
+.skill-group-title {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+  margin: 0 0 12px;
+}
+
+.skill-group-items {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+@media (max-width: 1024px) {
+  .skill-groups-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
-@media (max-width: 768px) {
-  .skills-heading {
-    font-size: 30px;
-    text-align: center;
+
+@media (max-width: 860px) {
+  .skills-top-grid {
+    grid-template-columns: 1fr;
+    gap: 24px;
   }
-  .greeting-text-p {
-    font-size: 16px;
-    line-height: normal;
+
+  .skills-lottie {
+    max-width: 300px;
   }
-  .skills-main-div {
-    flex-direction: column;
-  }
-  .skills-text-div {
-    margin-left: 0px;
-    margin: 20px;
-  }
-  .skills-text {
-    font-size: 16px;
-  }
-  .skills-text-subtitle {
-    font-size: 16px;
-    text-align: center;
-  }
-  .skills-image-div {
-    /* display: none; */
-    order: 2;
+}
+
+@media (max-width: 560px) {
+  .skill-groups-grid {
+    grid-template-columns: 1fr;
   }
 }

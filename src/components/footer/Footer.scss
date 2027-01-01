@@ -1,15 +1,48 @@
-@import "../../_globalColor";
-
-.footer-text {
-  text-align: center;
-  color: $subTitle !important;
+.site-footer {
+  border-top: 1px solid var(--border);
+  margin-top: 24px;
 }
 
-.dark-mode {
-  color: $textColorDark !important;
+.footer-inner {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 28px 24px 40px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 24px;
 }
 
-.footer-div {
-  margin-top: 2rem;
-  padding-bottom: 1rem;
+.footer-meta {
+  font-size: 0.88rem;
+  color: var(--ink-muted);
+
+  strong {
+    color: var(--ink);
+  }
+}
+
+.footer-right {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px;
+}
+
+.footer-text-link {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+
+  &:hover {
+    color: var(--accent);
+  }
+}
+
+@media (max-width: 680px) {
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
 }
