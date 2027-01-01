@@ -1,16 +1,21 @@
 {
-  "name": "Atit Bimali — Software Engineer",
+  "name": "Atit Bimali | Software Engineer",
   "short_name": "Atit Bimali",
   "description": "Portfolio, research, and engineering notes of Atit Bimali.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#F9F8F5",
-  "theme_color": "#21685A",
+  "background_color": "#FAFBFD",
+  "theme_color": "#0F766E",
   "icons": [
     {
       "src": "/favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml"
+    },
+    {
+      "src": "/android-chrome-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
     }
   ]
 }
