@@ -4,8 +4,8 @@
   "description": "Portfolio, research, and engineering notes of Atit Bimali.",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#FAFBFD",
-  "theme_color": "#0F766E",
+  "background_color": "#FAFAFD",
+  "theme_color": "#5B21B6",
   "icons": [
     {
       "src": "/favicon.svg",
