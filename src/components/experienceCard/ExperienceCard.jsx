@@ -7,7 +7,7 @@ export default function ExperienceCard({cardInfo}) {
     <article className="exp-card">
       <div
         className="exp-card-banner"
-        style={{background: cardInfo.accent || "#0F766E"}}
+        style={{"--card-accent": cardInfo.accent || "#5B21B6"}}
       >
         <div className="exp-card-brand">
           {cardInfo.companyUrl ? (
@@ -34,12 +34,12 @@ export default function ExperienceCard({cardInfo}) {
           <img
             src={cardInfo.companylogo}
             alt={cardInfo.company}
-            className="exp-logo-img"
+            className={`exp-logo-img ${cardInfo.logoFit === "cover" ? "is-cover" : ""}`}
           />
         ) : (
           <span
             className="exp-monogram"
-            style={{color: cardInfo.accent || "#0F766E"}}
+            style={{color: cardInfo.accent || "#5B21B6"}}
           >
             {cardInfo.monogram || cardInfo.company.slice(0, 2).toUpperCase()}
           </span>

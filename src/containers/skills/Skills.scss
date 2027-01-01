@@ -50,9 +50,40 @@
   height: 100%;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
+  border-top: 3px solid var(--accent);
   border-radius: var(--radius);
   padding: 20px;
   box-shadow: var(--shadow-sm);
+}
+
+.skill-groups-grid > :nth-child(2) {
+  .skill-group-card {
+    border-top-color: var(--accent-2);
+  }
+
+  .skill-group-title {
+    color: var(--accent-2);
+  }
+}
+
+.skill-groups-grid > :nth-child(3) {
+  .skill-group-card {
+    border-top-color: var(--accent-3);
+  }
+
+  .skill-group-title {
+    color: var(--accent-3);
+  }
+}
+
+.skill-groups-grid > :nth-child(4) {
+  .skill-group-card {
+    border-top-color: var(--accent-4);
+  }
+
+  .skill-group-title {
+    color: var(--accent-4);
+  }
 }
 
 .skill-group-title {

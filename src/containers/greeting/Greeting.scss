@@ -1,6 +1,17 @@
 .greeting-section {
   padding-top: 56px;
   padding-bottom: 52px;
+  background:
+    radial-gradient(
+      520px 280px at 80% 30%,
+      color-mix(in srgb, var(--accent-bright) 11%, transparent),
+      transparent 72%
+    ),
+    radial-gradient(
+      420px 240px at 14% 18%,
+      color-mix(in srgb, var(--accent-2) 8%, transparent),
+      transparent 70%
+    );
 }
 
 .greeting-grid {

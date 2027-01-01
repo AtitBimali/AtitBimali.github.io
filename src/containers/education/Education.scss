@@ -13,6 +13,7 @@
   padding: 24px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
+  border-left: 4px solid var(--accent-bright);
   border-radius: var(--radius);
   box-shadow: var(--shadow-sm);
   transition:
@@ -20,7 +21,7 @@
     box-shadow 0.16s ease;
 
   &:hover {
-    border-color: var(--accent);
+    border-color: var(--accent-bright);
     box-shadow: var(--shadow-md);
   }
 }

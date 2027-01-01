@@ -8,19 +8,19 @@
 .social-btn {
   width: 40px;
   height: 40px;
-  border-radius: 10px;
-  border: 1px solid var(--border);
-  background: var(--bg-elevated);
-  color: var(--ink-muted);
+  border-radius: 50%;
+  border: none;
+  background: #334155;
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.12);
   padding: 0;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   cursor: pointer;
   transition:
-    color 0.16s ease,
-    border-color 0.16s ease,
-    background-color 0.16s ease,
+    filter 0.16s ease,
+    box-shadow 0.16s ease,
     transform 0.14s ease;
 
   svg {
@@ -31,11 +31,51 @@
   }
 
   &:hover {
-    color: var(--accent);
-    border-color: var(--accent);
-    background: var(--accent-soft);
+    color: #ffffff;
+    filter: brightness(1.08);
+    box-shadow: 0 6px 14px rgba(15, 23, 42, 0.18);
     transform: translateY(-2px);
   }
+}
+
+.social-github {
+  background: #24292f;
+
+  [data-theme="dark"] & {
+    background: #334155;
+  }
+}
+
+.social-linkedin {
+  background: #0e76a8;
+}
+
+.social-medium {
+  background: #1f2937;
+
+  [data-theme="dark"] & {
+    background: #374151;
+  }
+}
+
+.social-twitter {
+  background: #1da1f2;
+}
+
+.social-stackoverflow {
+  background: #f48024;
+}
+
+.social-instagram {
+  background: #c13584;
+}
+
+.social-facebook {
+  background: #3b5998;
+}
+
+.social-email {
+  background: #ea4335;
 }
 
 .social-media-bar.is-compact {
@@ -44,7 +84,6 @@
   .social-btn {
     width: 34px;
     height: 34px;
-    border-radius: 8px;
 
     svg {
       width: 15px;

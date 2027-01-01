@@ -19,8 +19,19 @@ export default function StartupProject() {
           <Reveal key={project.projectName} delay={(i % 3) * 0.05}>
             <article className="project-card">
               {project.image && (
-                <div className="project-media">
-                  <img src={project.image} alt={project.projectName} />
+                <div
+                  className="project-media"
+                  style={
+                    project.imageBg ? {background: project.imageBg} : undefined
+                  }
+                >
+                  <img
+                    src={project.image}
+                    alt={project.projectName}
+                    className={
+                      project.imageFit === "contain" ? "is-contain" : undefined
+                    }
+                  />
                 </div>
               )}
               <div className="project-body">

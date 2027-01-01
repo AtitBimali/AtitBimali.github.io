@@ -2,19 +2,24 @@
   margin-top: 20px;
   background: var(--bg-elevated);
   border: 1px solid var(--border);
+  border-left: 4px solid var(--accent-bright);
   border-radius: var(--radius);
   padding: 32px;
   box-shadow: var(--shadow-sm);
 }
 
 .research-period {
+  display: inline-block;
   font-family: var(--font-mono);
   font-size: 0.76rem;
   font-weight: 600;
   text-transform: uppercase;
   letter-spacing: 0.06em;
   color: var(--accent);
-  margin-bottom: 10px;
+  background: var(--accent-soft);
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 12px;
 }
 
 .research-title {

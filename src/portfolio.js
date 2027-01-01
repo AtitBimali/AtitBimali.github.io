@@ -1,4 +1,7 @@
+import saarathiLogo from "./assets/images/saarathi-academy.png";
+import nspLogo from "./assets/images/nsp-partners.png";
 import allyLogo from "./assets/images/Ally Logo.png";
+import turingLogo from "./assets/images/turing-logo.svg";
 import codeHimalayaLogo from "./assets/images/Code-Himalaya logo.png";
 import vidhyproLogo from "./assets/images/vidhy pro.jpg";
 import upworkLogo from "./assets/images/upwork.png";
@@ -7,6 +10,7 @@ import newSummitLogo from "./assets/images/new_summit_logo.jpg";
 import arnikoLogo from "./assets/images/arniko.jpg";
 
 import allyDashboard from "./assets/images/ally dashboard.png";
+import autoquoteImg from "./assets/images/autoquote.png";
 import providhyImg from "./assets/images/providhy.png";
 import dblegalImg from "./assets/images/DBLegal.png";
 import nepalSportsImg from "./assets/images/nepal_sports.png";
@@ -194,8 +198,8 @@ export const workExperiences = {
       role: "AI Engineering & ML Instructor",
       company: "Saarathi Academy",
       companyUrl: "https://saarathiacademy.com.np/",
-      monogram: "SA",
-      accent: "#0F766E",
+      companylogo: saarathiLogo,
+      accent: "#EA580C",
       badge: "Part-time",
       date: "Dec 2026 - Present",
       location: "Kathmandu, Nepal",
@@ -209,7 +213,7 @@ export const workExperiences = {
       role: "Software Engineer",
       company: "N&S Partners",
       companyUrl: "https://www.nsp-inc.com/",
-      monogram: "N&S",
+      companylogo: nspLogo,
       accent: "#1E3A5F",
       badge: "Remote",
       date: "May 2026 - Oct 2026",
@@ -225,7 +229,8 @@ export const workExperiences = {
       company: "Ally Solutions",
       companyUrl: "https://www.allysolutions.ai/",
       companylogo: allyLogo,
-      accent: "#0D9488",
+      logoFit: "cover",
+      accent: "#4F46E5",
       badge: "Remote",
       date: "Jan 2025 - Apr 2026",
       location: "Boca Raton, FL, USA",
@@ -239,8 +244,9 @@ export const workExperiences = {
       role: "LLM Trainer",
       company: "Turing",
       companyUrl: "https://www.turing.com/",
-      monogram: "T",
-      accent: "#334155",
+      companylogo: turingLogo,
+      logoFit: "cover",
+      accent: "#1E293B",
       badge: "Contract",
       date: "Sep 2025 - Nov 2025",
       location: "Remote",
@@ -269,7 +275,8 @@ export const workExperiences = {
       company: "Vidhypro",
       companyUrl: "https://vidhypro.com/",
       companylogo: vidhyproLogo,
-      accent: "#0369A1",
+      logoFit: "cover",
+      accent: "#15803D",
       date: "Sep 2022 - Dec 2024",
       location: "Lalitpur, Nepal",
       descBullets: [
@@ -283,7 +290,7 @@ export const workExperiences = {
       role: "Django & Flask Developer",
       company: "Supercomm IT",
       companylogo: upworkLogo,
-      accent: "#15803D",
+      accent: "#0F766E",
       badge: "Contract",
       date: "Jan 2023 - May 2023",
       location: "Thailand (Remote)",
@@ -298,7 +305,7 @@ export const workExperiences = {
       company: "Tech Himalayan",
       companyUrl: "https://techhimalaya.com/",
       companylogo: techHimalayaLogo,
-      accent: "#B45309",
+      accent: "#0C2D57",
       badge: "Contract",
       date: "2022 - Jan 2023",
       location: "Chitwan, Nepal",
@@ -312,7 +319,7 @@ export const workExperiences = {
       role: "Freelance Web Developer",
       company: "Fiverr & Upwork",
       companylogo: upworkLogo,
-      accent: "#0F766E",
+      accent: "#15803D",
       date: "2021 - 2024",
       location: "Remote",
       descBullets: [
@@ -352,6 +359,9 @@ export const bigProjects = {
       footerLink: [{name: "Visit Website", url: "https://allysolutions.ai/"}]
     },
     {
+      image: autoquoteImg,
+      imageFit: "contain",
+      imageBg: "#f7f8fa",
       projectName: "AutoQuote",
       projectDesc:
         "AI-powered B2B sales proposal and quotation software with automated document creation, Google Drive context ingestion, embeddable quote widgets, and WhatsApp bot quotes.",

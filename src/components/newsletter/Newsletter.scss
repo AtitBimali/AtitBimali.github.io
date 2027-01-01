@@ -1,6 +1,10 @@
 .newsletter-band {
-  background: var(--bg-elevated);
-  border: 1px solid var(--border);
+  background: linear-gradient(
+    135deg,
+    color-mix(in srgb, var(--accent-bright) 6%, var(--bg-elevated)),
+    color-mix(in srgb, var(--accent-2) 6%, var(--bg-elevated))
+  );
+  border: 1px solid color-mix(in srgb, var(--accent-bright) 24%, var(--border));
   border-radius: var(--radius);
   padding: 36px;
   display: grid;

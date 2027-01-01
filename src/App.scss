@@ -65,23 +65,15 @@
 }
 
 .btn-primary {
-  background: var(--accent);
-  border-color: var(--accent);
-  color: #ffffff;
-
-  [data-theme="dark"] & {
-    color: #06211e;
-  }
+  background: var(--btn-primary-bg);
+  border-color: var(--btn-primary-bg);
+  color: var(--btn-primary-ink);
 
   &:hover {
-    background: var(--accent-hover);
-    border-color: var(--accent-hover);
-    color: #ffffff;
+    background: var(--btn-primary-hover);
+    border-color: var(--btn-primary-hover);
+    color: var(--btn-primary-ink);
     box-shadow: var(--shadow-sm);
-
-    [data-theme="dark"] & {
-      color: #06211e;
-    }
   }
 }
 
@@ -100,6 +92,9 @@
   background: var(--bg-subtle);
   color: var(--ink-muted);
   border: 1px solid var(--border);
+  transition:
+    border-color 0.15s ease,
+    color 0.15s ease;
 }
 
 .toast-banner {

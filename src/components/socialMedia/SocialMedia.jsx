@@ -72,7 +72,7 @@ export default function SocialMedia({compact = false}) {
           href={item.href}
           target="_blank"
           rel="noreferrer"
-          className="social-btn"
+          className={`social-btn social-${item.key}`}
           aria-label={item.label}
           title={item.label}
         >
@@ -83,7 +83,7 @@ export default function SocialMedia({compact = false}) {
       ))}
       <button
         type="button"
-        className="social-btn"
+        className="social-btn social-email"
         onClick={copyEmail}
         aria-label={`Copy email ${socialMediaLinks.email}`}
         title={`Copy email: ${socialMediaLinks.email}`}

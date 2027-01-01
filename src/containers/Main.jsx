@@ -108,12 +108,12 @@ export default function Main() {
           <Greeting />
           <CurrentFocus />
           <Skills />
-          <Education />
           <WorkExperience />
           <Research />
           <StartupProject />
           <Projects />
           <Notes />
+          <Education />
           <Achievement />
           <Blogs />
           <Podcast />
